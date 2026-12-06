@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" />
+  <title>Criar Conta • Colmeia</title>
+  <link rel="stylesheet" href="criarconta.css" />
+</head>
+<body>
+  <div class="cadastro-colmeia">
+    <main class="conteudo-principal">
+      <div class="cadastro-formulario">
+        <!-- Cabeçalho do Card -->
+        <div class="apresentacao">
+          <span class="subtitulo-topo">BEM-VINDO À COLMEIA</span>
+          <h1 class="titulo-principal">Crie sua conta</h1>
+          <p class="descricao-topo">Seu próximo passo começa por aqui.</p>
+        </div>
+
+        <!-- Abas Entrar / Criar conta -->
+        <div class="navegacao-abas">
+          <a href="login.html" class="aba-item">Entrar</a>
+          <a href="criarconta.html" class="aba-item ativa">Criar conta</a>
+        </div>
+
+        <!-- Formulário funcional -->
+        <form class="formulario-campos" action="#" method="POST">
+          <div class="campo-grupo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Como você se chama?" required />
+          </div>
+
+          <div class="campo-grupo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required />
+          </div>
+
+          <div class="campo-grupo">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" placeholder="Crie uma senha segura" minlength="8" required />
+            <span class="dica-senha">Use pelo menos 8 caracteres.</span>
+          </div>
+
+          <label class="consentimento">
+            <input type="checkbox" id="termos" name="termos" required />
+            <span>
+              Li e aceito os <a href="#">Termos de Uso</a> e a<br />
+              <a href="#">Política de Privacidade</a>.
+            </span>
+          </label>
+
+          <div class="acoes-cadastro">
+            <button type="submit" class="btn-primario">Criar minha conta</button>
+
+            <p class="rodape-form">
+              Já tem uma conta? <a href="login.html">Entrar</a>
+            </p>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- Rodapé da Página -->
+    <footer class="rodape-pagina">
+      <img class="logo-rodape" src="imagens/horizontal.svg" alt="Zumbidu" />
+      <p class="slogan-rodape">Dê um zum e venha fazer parte da colmeia!</p>
+    </footer>
+  </div>
+</body>
+</html>
