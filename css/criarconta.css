@@ -1,0 +1,294 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Alegreya-Regular", Georgia, serif;
+}
+
+body, html {
+  height: 100%;
+  background-color: #f9cc15;
+}
+
+a {
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: "Alegreya-Regular";
+  src: url("../fonte/Alegreya/Alegreya-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Alegreya-Medium";
+  src: url("../fonte/Alegreya/Alegreya-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Alegreya-SemiBold";
+  src: url("../fonte/alegreya-semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* ================= FUNDO E ESTRUTURA GERAL ================= */
+.cadastro-colmeia {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f9cc15;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='194' viewBox='0 0 112 194'%3E%3Cpath d='M56 0 L112 32.33 L112 97 L56 129.33 L0 97 L0 32.33 Z M56 129.33 L56 194 M0 161.66 L56 194 L112 161.66' fill='none' stroke='%235a1d6d' stroke-width='1' stroke-opacity='0.65'/%3E%3C/svg%3E");
+  background-size: 112px 194px;
+}
+
+.conteudo-principal {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+/* ================= CARTÃO DE CADASTRO ================= */
+.cadastro-formulario {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 528px;
+  gap: 24px;
+  padding: 38px 48px 34px;
+  background-color: #fffcf4;
+  border-radius: 28px;
+  box-shadow: 0px 20px 64px #2b0b423d;
+}
+
+.apresentacao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.subtitulo-topo {
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 700;
+  color: #581c87;
+  font-size: 11px;
+  letter-spacing: 1.7px;
+  line-height: 16px;
+}
+
+.titulo-principal {
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 700;
+  color: #321343;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.descricao-topo {
+  color: #716678;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* ================= ABAS ENTRAR / CRIAR CONTA ================= */
+.navegacao-abas {
+  display: flex;
+  width: 100%;
+  height: 52px;
+  gap: 4px;
+  padding: 4px;
+  background-color: #efe9f2;
+  border-radius: 12px;
+}
+
+.aba-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #716678;
+  transition: all 0.2s ease;
+}
+
+.aba-item:hover {
+  color: #581c87;
+}
+
+.aba-item.ativa {
+  background-color: #ffffff;
+  color: #581c87;
+  box-shadow: 0px 2px 5px #33143f14;
+}
+
+/* ================= CAMPOS DO FORMULÁRIO ================= */
+.formulario-campos {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.campo-grupo label {
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 600;
+  color: #321343;
+  font-size: 13px;
+}
+
+.campo-grupo input {
+  width: 100%;
+  height: 54px;
+  padding: 0 16px;
+  background-color: #ffffff;
+  border: 1px solid #ded5e4;
+  border-radius: 10px;
+  font-family: "Alegreya-Regular", Georgia, serif;
+  font-size: 14px;
+  color: #321343;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-grupo input::placeholder {
+  color: #716678;
+}
+
+.campo-grupo input:focus {
+  border-color: #581c87;
+  box-shadow: 0 0 0 3px rgba(88, 28, 135, 0.12);
+}
+
+.dica-senha {
+  color: #716678;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+/* ================= CHECKBOX DE TERMOS ================= */
+.consentimento {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 17.4px;
+  color: #716678;
+}
+
+.consentimento input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  accent-color: #581c87;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.consentimento a {
+  color: #581c87;
+  text-decoration: underline;
+}
+
+/* ================= BOTÃO E LINK DE LOGIN ================= */
+.acoes-cadastro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.btn-primario {
+  width: 100%;
+  height: 56px;
+  background-color: #581c87;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-primario:hover {
+  background-color: #46156d;
+}
+
+.btn-primario:active {
+  transform: scale(0.99);
+}
+
+.rodape-form {
+  text-align: center;
+  font-size: 13px;
+  color: #716678;
+}
+
+.rodape-form a {
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 600;
+  color: #581c87;
+}
+
+.rodape-form a:hover {
+  text-decoration: underline;
+}
+
+/* ================= RODAPÉ DA PÁGINA ================= */
+.rodape-pagina {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 76px;
+  padding: 16px 48px 20px;
+  background-color: #f9cc15;
+}
+
+/* Transição degradê suave entre a colmeia e o rodapé amarelo sólido */
+.rodape-pagina::before {
+  content: "";
+  position: absolute;
+  top: -36px;
+  left: 0;
+  width: 100%;
+  height: 36px;
+  background: linear-gradient(to bottom, rgba(249, 204, 21, 0) 0%, #f9cc15 100%);
+  pointer-events: none;
+}
+
+.logo-rodape {
+  height: 38px;
+  width: auto;
+  display: block;
+}
+
+.slogan-rodape {
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 700;
+  color: #581c87;
+  font-size: 17px;
+  white-space: nowrap;
+}
