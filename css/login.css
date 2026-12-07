@@ -1,631 +1,224 @@
 @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
-
-* {
+*{
   -webkit-font-smoothing: antialiased;
+}
+
+*{
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Alegreya-Regular", Georgia, serif;
 }
 
-html,
-body {
-  margin: 0px;
-  min-height: 100%;
-}
-
-button:focus-visible {
-  outline: 2px solid #4a90e2 !important;
-  outline: -webkit-focus-ring-color auto 5px !important;
-}
-
-a {
-  text-decoration: none;
-}
-
-@font-face {
-  font-family: "Alegreya-Regular";
-  src: url("./fonte/Alegreya/Alegreya-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Alegreya-SemiBold";
-  src: url("./fonte/Alegreya/alegreya-semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Alegreya-Medium";
-  src: url("./fonte/Alegreya/Alegreya-Medium.ttf") format(".ttf"),
-       url("./fonte/Alegreya/Alegreya-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-}
-
-.login-colmeia {
-  position: relative;
-  width: 1440px;
-  height: 1024px;
-  margin: 0 auto;
-  background-color: #facc15;
-  overflow: hidden;
-  border: 1px solid #000000;
-  background-image: url(./imagens/fundo_cadastro.svg);
-  background-size: 100% 100%;
-}
-
-/* ================= CABEÇALHO RESPONSIVO ================= */
-.navbar-container {
-  position: absolute;
-  top: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 1160px;
-  max-width: 94vw;
-  z-index: 20;
-  filter: drop-shadow(0px 8px 20px rgba(0, 0, 0, 0.05));
-}
-
-.navbar {
-  position: relative;
-  width: 100%;
-  height: 88px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 clamp(24px, 4.5vw, 65px) 0 clamp(28px, 6.5vw, 95px);
-  font-family: "Alegreya-Medium", Georgia, serif;
-}
-
-.navbar-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
+body, html {
   height: 100%;
-  z-index: 0;
-  pointer-events: none;
+  background-color: #f9cc15;
 }
 
-.nav-main {
-  position: relative;
-  z-index: 1;
+/* Container Principal com Fundo de Colmeia */
+.login-colmeia {
+  min-height: 100vh;
   display: flex;
-  align-items: center;
-  gap: clamp(24px, 5vw, 85px);
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f9cc15;
+  /* Padrão geométrico de hexágonos igual ao layout */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='194' viewBox='0 0 112 194'%3E%3Cpath d='M56 0 L112 32.33 L112 97 L56 129.33 L0 97 L0 32.33 Z M56 129.33 L56 194 M0 161.66 L56 194 L112 161.66' fill='none' stroke='%235a1d6d' stroke-width='1' stroke-opacity='0.65'/%3E%3C/svg%3E");
+  background-size: 112px 194px;
 }
 
-.logo img {
-  height: clamp(30px, 3vw, 38px);
-  width: auto;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: clamp(20px, 4.5vw, 78px);
-}
-
-.nav-links a {
-  color: #1a1a1a;
-  font-size: clamp(1rem, 1.3vw, 1.2rem);
-  font-weight: 500;
-  white-space: nowrap;
-  transition: opacity 0.2s;
-}
-
-.nav-links a:hover {
-  opacity: 0.7;
-}
-
-.mobile-only-login,
-.menu-toggle {
-  display: none;
-}
-
-/* Submenu */
-.has-dropdown {
-  position: relative;
-}
-
-.dropdown-menu {
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  transform: translateX(-50%) translateY(10px);
-  background-color: #fbf0c9;
-  min-width: 190px;
-  padding: 10px 0;
+/* Cartão Central Branco */
+.cadastro-formulrio {
+  background-color: #fdfbf7;
+  width: 100%;
+  max-width: 440px;
+  margin: auto;
+  padding: 40px 36px;
   border-radius: 20px;
-  box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.08);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
-  z-index: 30;
+  box-shadow: 0 14px 35px rgba(45, 16, 56, 0.16);
 }
 
-.dropdown-menu::before {
-  content: "";
-  position: absolute;
-  top: -16px;
-  left: 0;
-  width: 100%;
-  height: 16px;
-}
-
-.has-dropdown:hover .dropdown-menu,
-.has-dropdown:focus-within .dropdown-menu {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transform: translateX(-50%) translateY(14px);
-}
-
-.dropdown-menu a {
-  display: block;
-  padding: 10px 22px;
-  font-size: 1.05rem;
-  color: #1a1a1a;
-  text-align: center;
-}
-
-.dropdown-menu a:hover {
-  background-color: rgba(224, 177, 27, 0.22);
-  opacity: 1;
-}
-
-/* Botão Login */
-.nav-login {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  gap: clamp(10px, 1.8vw, 24px);
-  color: #1a1a1a;
-  font-family: "Alegreya-SemiBold", Georgia, serif;
-  font-weight: 700;
-  font-size: clamp(1rem, 1.2vw, 1.15rem);
-  white-space: nowrap;
-}
-
-.nav-login img {
-  height: clamp(36px, 3.5vw, 46px);
-  width: auto;
-}
-
-/* ================= BREAKPOINT TABLET / CELULAR (< 900px) ================= */
-@media (max-width: 900px) {
-  .navbar {
-    height: 72px;
-    padding: 0 28px;
-    background-color: #fbf0c9;
-    border-radius: 44px;
-  }
-
-  /* Esconde o SVG recortado para a pílula não deformar */
-  .navbar-bg,
-  .nav-login {
-    display: none;
-  }
-
-  .menu-toggle {
-    display: block;
-    background: none;
-    border: none;
-    font-size: 28px;
-    color: #321343;
-    cursor: pointer;
-    z-index: 2;
-  }
-
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    position: absolute;
-    top: 82px;
-    left: 0;
-    width: 100%;
-    background-color: #fbf0c9;
-    padding: 24px 0;
-    border-radius: 28px;
-    box-shadow: 0px 14px 30px rgba(0, 0, 0, 0.12);
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .mobile-only-login {
-    display: block;
-    margin-top: 6px;
-    padding-top: 12px;
-    border-top: 1px solid rgba(50, 19, 67, 0.15);
-    width: 70%;
-    text-align: center;
-  }
-
-  .mobile-only-login a {
-    font-weight: 700;
-    color: #581c87;
-  }
-
-  /* Submenu empilhado no mobile */
-  .dropdown-menu {
-    position: static;
-    transform: none;
-    box-shadow: none;
-    background-color: rgba(224, 177, 27, 0.15);
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    margin-top: 8px;
-    padding: 6px 0;
-  }
-
-  .has-dropdown:hover .dropdown-menu {
-    transform: none;
-  }
-}
-
-/* ================= FORMULÁRIO DE LOGIN ================= */
-.login-colmeia .cadastro-formulrio {
-  display: flex;
-  flex-direction: column;
-  width: 528px;
-  height: 684px;
-  align-items: flex-start;
-  gap: 26px;
-  padding: 38px 48px 34px;
-  position: absolute;
-  top: 190px;
-  left: 456px;
-  background-color: #fffcf4;
-  border-radius: 28px;
-  overflow: hidden;
-  box-shadow: 0px 20px 64px #2b0b423d;
-  z-index: 5;
-}
-
-.login-colmeia .apresentao {
-  display: flex;
-  flex-direction: column;
-  width: 432px;
-  align-items: flex-start;
-  gap: 8px;
-  position: relative;
-  flex: 0 0 auto;
-  overflow: hidden;
-}
-
-.login-colmeia .text-wrapper {
-  position: relative;
-  width: fit-content;
-  margin-top: -1px;
-  font-family: "Inter-Bold", Helvetica, sans-serif;
-  font-weight: 700;
-  color: #581c87;
+/* Cabeçalho do Card */
+.apresentao .text-wrapper {
   font-size: 11px;
-  letter-spacing: 1.7px;
-  line-height: 16px;
-  white-space: nowrap;
-}
-
-.login-colmeia .volte {
-  position: relative;
-  width: fit-content;
-  margin-right: -2px;
-  font-family: "Inter-Bold", Helvetica, sans-serif;
   font-weight: 700;
-  color: #321343;
-  font-size: 34px;
-  letter-spacing: 0;
-  line-height: 49.3px;
-  white-space: nowrap;
+  letter-spacing: 0.8px;
+  color: #5b2178;
+  text-transform: uppercase;
+  margin-bottom: 6px;
 }
 
-.login-colmeia .navegao-entrar-e {
+.apresentao .volte {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2c1438;
+  margin-bottom: 24px;
+}
+
+/* Seletor Entrar / Criar Conta */
+.navegao-entrar-e {
   display: flex;
-  width: 432px;
-  height: 52px;
-  align-items: flex-start;
-  gap: 4px;
+  background-color: #eeeaf3;
+  border-radius: 12px;
   padding: 4px;
-  position: relative;
-  background-color: #efe9f2;
-  border-radius: 12px;
-  overflow: hidden;
+  margin-bottom: 22px;
 }
 
-.login-colmeia .entrar {
-  display: flex;
-  width: 210px;
-  height: 44px;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  background-color: #ffffff;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0px 2px 5px #ffffff;
-}
-
-.login-colmeia .div {
-  font-size: 15px;
-  line-height: 21.8px;
-  position: relative;
-  width: fit-content;
-  font-family: "Inter-SemiBold", Helvetica, sans-serif;
-  font-weight: 600;
-  color: #581c87;
-  letter-spacing: 0;
-  white-space: nowrap;
-}
-
-.login-colmeia .criar-conta {
-  display: flex;
-  width: 210px;
-  height: 44px;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0px 2px 5px #33143f14;
-}
-
-.login-colmeia .rectangle {
-  position: relative;
-  width: 431px;
-  height: 51px;
-}
-
-.login-colmeia .dados-de-cadastro {
-  display: flex;
-  flex-direction: column;
-  width: 432px;
-  align-items: flex-start;
-  gap: 18px;
-  position: relative;
-  flex: 0 0 auto;
-}
-
-.login-colmeia .senha {
-  display: flex;
-  flex-direction: column;
-  width: 432px;
-  align-items: flex-start;
-  gap: 7px;
-  position: relative;
-  flex: 0 0 auto;
-}
-
-.login-colmeia .text-wrapper-2 {
-  position: relative;
-  width: fit-content;
-  margin-top: -1px;
-  font-family: "Inter-SemiBold", Helvetica, sans-serif;
-  font-weight: 600;
-  color: #321343;
-  font-size: 13px;
-  letter-spacing: 0;
-  line-height: 18.9px;
-  white-space: nowrap;
-}
-
-.login-colmeia .campo-senha {
-  display: flex;
-  width: 432px;
-  height: 54px;
-  align-items: center;
-  padding: 0px 0px 0px 16px;
-  position: relative;
-  background-color: #ffffff;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid #ded5e4;
-}
-
-.login-colmeia .crie-uma-senha {
-  position: relative;
-  width: fit-content;
-  font-family: "Inter-Regular", Helvetica, sans-serif;
-  font-weight: 400;
-  color: #716678;
+.navegao-entrar-e > div {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 9px;
   font-size: 14px;
-  letter-spacing: 0;
-  line-height: 20.3px;
-  white-space: nowrap;
-}
-
-.login-colmeia .p {
-  position: relative;
-  width: fit-content;
-  font-family: "Inter-Regular", Helvetica, sans-serif;
-  font-weight: 400;
-  color: #716678;
-  font-size: 12px;
-  letter-spacing: 0;
-  line-height: 17.4px;
-  white-space: nowrap;
-}
-
-.login-colmeia .aes-de-cadastro {
-  display: flex;
-  flex-direction: column;
-  width: 432px;
-  align-items: flex-start;
-  gap: 16px;
-  position: relative;
-  flex: 0 0 auto;
-}
-
-.login-colmeia .group {
-  position: relative;
-  width: 432px;
-  height: 56px;
-}
-
-.login-colmeia .acessar-minha-conta {
-  display: flex;
-  width: 432px;
-  height: 56px;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  background-color: #581c87;
-  border-radius: 12px;
-  overflow: hidden;
+  font-weight: 700;
   cursor: pointer;
 }
 
-.login-colmeia .criar-minha-conta {
-  position: relative;
-  width: fit-content;
-  font-family: "Inter-SemiBold", Helvetica, sans-serif;
-  font-weight: 600;
-  color: #ffffff;
-  font-size: 15px;
-  letter-spacing: 0;
-  line-height: 21.8px;
-  white-space: nowrap;
+.navegao-entrar-e .entrar {
+  background-color: #ffffff;
+  color: #5b2178;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
-.login-colmeia .j-tem-uma-conta {
-  display: flex;
-  width: 432px;
-  height: 24px;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  position: relative;
+.navegao-entrar-e .criar-conta a {
+  text-decoration: none;
+  color: #5b2178;
+  display: block;
 }
 
-.login-colmeia .j-tem-uma-conta-2 {
-  position: relative;
-  width: fit-content;
-  font-family: "Inter-Regular", Helvetica, sans-serif;
-  font-weight: 400;
-  color: #716678;
-  font-size: 13px;
-  letter-spacing: 0;
-  line-height: 18.9px;
-  white-space: nowrap;
-}
-
-.login-colmeia .entrar-2 {
-  font-size: 13px;
-  line-height: 18.9px;
-  position: relative;
-  width: fit-content;
-  font-family: "Inter-SemiBold", Helvetica, sans-serif;
-  font-weight: 600;
-  color: #581c87;
-  letter-spacing: 0;
-  white-space: nowrap;
-}
-
-.login-colmeia .line {
-  left: 501px;
-  position: absolute;
-  top: 470px;
-  width: 180px;
-  height: 1px;
-  object-fit: cover;
-  z-index: 6;
-}
-
-.login-colmeia .line-2 {
-  left: 762px;
-  position: absolute;
-  top: 470px;
-  width: 180px;
-  height: 1px;
-  object-fit: cover;
-  z-index: 6;
-}
-
-/* ================= BOTÃO GOOGLE ================= */
+/* Botão Google */
 .btn-google {
+  width: 100%;
+  height: 44px;
+  background-color: #ffffff;
+  border: 1.5px solid #f7ce3e;
+  border-radius: 22px;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 51px;
-  background-color: #fffcf4;
-  border: 1.5px solid #facc15;
-  border-radius: 999px;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  transition: background-color 0.2s;
 }
 
 .btn-google:hover {
-  background-color: #fef9e6;
-  box-shadow: 0px 4px 12px rgba(250, 204, 21, 0.25);
+  background-color: #fffdf5;
 }
 
-.btn-google:active {
-  transform: scale(0.99);
-}
-
-/* ================= LINHAS DIVISÓRIAS ================= */
+/* Duas linhas divisórias */
 .divisor-google {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  width: 100%;
-  gap: 64px; /* Espaço vazio no meio entre as duas linhas */
-  margin-top: -10px;
+  gap: 64px;
+  margin: 14px 0 18px;
 }
 
 .divisor-google span {
   flex: 1;
-  height: 1px;
-  background-color: #6b7280;
+  height: 1.5px;
+  background-color: #8c7b96;
 }
 
-/* ================= RODAPÉ ================= */
-.login-colmeia .rectangle-2 {
-  position: absolute;
-  top: 943px;
-  left: 0;
-  width: 1440px;
-  height: 81px;
-  background-color: #facc15;
+/* Campos do Formulário */
+.dados-de-cadastro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.login-colmeia .text-wrapper-3 {
-  position: absolute;
-  top: 955px;
-  left: 582px;
-  font-family: "Inter-SemiBold", Helvetica, sans-serif;
-  font-weight: 600;
-  color: #321343;
+.senha {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.text-wrapper-2 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2c1438;
+}
+
+.campo-senha {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #e2dfe6;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: #2c1438;
+  outline: none;
+}
+
+.campo-senha::placeholder {
+  color: #8d8a94;
+}
+
+.campo-senha:focus {
+  border-color: #5b2178;
+}
+
+.p {
   font-size: 11px;
-  letter-spacing: 1.8px;
-  line-height: 16px;
-  white-space: nowrap;
+  color: #777380;
+  margin-top: -6px;
 }
 
-.login-colmeia .text-wrapper-4 {
-  position: absolute;
-  top: 975px;
-  left: 1000px;
-  width: max-content;
-  white-space: nowrap;
-  font-family: "Alegreya-Medium", Georgia, serif;
-  font-weight: 500;
-  color: #581c87;
-  font-size: 20px;
-  letter-spacing: 0;
-  line-height: normal;
+/* Botão Principal e Recuperar Senha */
+.aes-de-cadastro {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
 }
 
-.login-colmeia .img {
-  position: absolute;
-  top: 952px;
-  left: 28px;
-  width: 214px;
-  height: 72px;
+.acessar-minha-conta {
+  width: 100%;
+  height: 46px;
+  background-color: #5b1d78;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.acessar-minha-conta:hover {
+  background-color: #481560;
+}
+
+.j-tem-uma-conta {
+  font-size: 12px;
+  color: #6f6b78;
+}
+
+.entrar-2 {
+  color: #5b1d78;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+/* Rodapé Amarelo Sólido */
+.footer-colmeia {
+  background-color: #f9cc15;
+  padding: 18px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-colmeia .img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.footer-colmeia .text-wrapper-4 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #4b1863;
 }

@@ -3,13 +3,14 @@
 * {
   -webkit-font-smoothing: antialiased;
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Alegreya-Regular", Georgia, serif;
 }
 
-html,
-body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: "Alegreya-Regular", Georgia, serif;
+body, html {
+  height: 100%;
+  background-color: #f9cc15;
 }
 
 a {
@@ -18,22 +19,21 @@ a {
 
 @font-face {
   font-family: "Alegreya-Regular";
-  src: url("./fonte/Alegreya/Alegreya-Regular.ttf") format("truetype");
+  src: url("../fonte/Alegreya/Alegreya-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Alegreya-Medium";
-  src: url("./fonte/Alegreya/Alegreya-Medium.ttf") format(".ttf"),
-       url("./fonte/Alegreya/Alegreya-Medium.ttf") format("truetype");
+  src: url("../fonte/Alegreya/Alegreya-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Alegreya-SemiBold";
-  src: url("./fonte/alegreya-semibold.ttf") format("truetype");
+  src: url("../fonte/alegreya-semibold.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
 }
@@ -45,10 +45,9 @@ a {
   justify-content: space-between;
   min-height: 100vh;
   width: 100%;
-  background-color: #facc15;
-  background-image: url(imagens/fundo_cadastro.svg);
-  background-size: cover;
-  background-position: center;
+  background-color: #f9cc15;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='194' viewBox='0 0 112 194'%3E%3Cpath d='M56 0 L112 32.33 L112 97 L56 129.33 L0 97 L0 32.33 Z M56 129.33 L56 194 M0 161.66 L56 194 L112 161.66' fill='none' stroke='%235a1d6d' stroke-width='1' stroke-opacity='0.65'/%3E%3C/svg%3E");
+  background-size: 112px 194px;
 }
 
 .conteudo-principal {
@@ -258,48 +257,38 @@ a {
 
 /* ================= RODAPÉ DA PÁGINA ================= */
 .rodape-pagina {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  min-height: 81px;
-  padding: 12px 48px;
-  background-color: #facc15;
+  min-height: 76px;
+  padding: 16px 48px 20px;
+  background-color: #f9cc15;
+}
+
+/* Transição degradê suave entre a colmeia e o rodapé amarelo sólido */
+.rodape-pagina::before {
+  content: "";
+  position: absolute;
+  top: -36px;
+  left: 0;
+  width: 100%;
+  height: 36px;
+  background: linear-gradient(to bottom, rgba(249, 204, 21, 0) 0%, #f9cc15 100%);
+  pointer-events: none;
 }
 
 .logo-rodape {
-  height: 54px;
+  height: 38px;
   width: auto;
+  display: block;
 }
 
 .slogan-rodape {
-  font-family: "Alegreya-Medium", Georgia, serif;
-  font-weight: 500;
+  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-weight: 700;
   color: #581c87;
-  font-size: 20px;
+  font-size: 17px;
   white-space: nowrap;
-}
-
-/* ================= RESPONSIVIDADE (CELULARES) ================= */
-@media (max-width: 600px) {
-  .cadastro-formulario {
-    padding: 28px 24px;
-    border-radius: 22px;
-  }
-
-  .titulo-principal {
-    font-size: 28px;
-  }
-
-  .rodape-pagina {
-    flex-direction: column;
-    gap: 10px;
-    padding: 20px 16px;
-    text-align: center;
-  }
-
-  .slogan-rodape {
-    font-size: 17px;
-    white-space: normal;
-  }
 }
