@@ -1,112 +1,263 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zumbidu - Sobre nós</title>
-    <link rel="stylesheet" href="css/styles_index.css">
-    <link rel="stylesheet" href="css/sobre.css">
+    <title>Sobre Nós - Zumibidu</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fff1c4;
+            font-family: Georgia, serif;
+            color: #171717;
+        }
+
+        header {
+            width: 80%;
+            height: 45px;
+            margin: 10px auto;
+            background-color: #f8dfaa;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .logo {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 35px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #171717;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a56b16;
+        }
+
+        .login {
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        .conteudo {
+            width: 85%;
+            margin: 25px auto 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .parte-superior {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100px;
+        }
+
+        .abelha {
+            font-size: 75px;
+            margin-left: 35px;
+        }
+
+        .foto-grupo {
+            width: 135px;
+            height: 90px;
+            border-radius: 50%;
+            background-color: #d6d6d6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 12px;
+            margin-right: 25px;
+        }
+
+        .parte-inferior {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card {
+            background-color: #f8e8d2;
+            width: 28%;
+            height: 170px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card h2 {
+            font-size: 11px;
+            font-weight: normal;
+            margin-bottom: 18px;
+        }
+
+        .card p {
+            font-size: 6px;
+            line-height: 1.5;
+            text-align: justify;
+            padding: 0 15px;
+        }
+
+        .pote {
+            font-size: 85px;
+            text-align: center;
+        }
+
+        footer {
+            width: 100%;
+            height: 42px;
+            background-color: #182130;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 10px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                width: 95%;
+            }
+
+            nav {
+                gap: 10px;
+            }
+
+            nav a {
+                font-size: 9px;
+            }
+
+            .conteudo {
+                width: 95%;
+            }
+
+            .parte-inferior {
+                gap: 10px;
+            }
+
+            .card {
+                width: 32%;
+                padding: 8px;
+            }
+
+            .card p {
+                padding: 0;
+                font-size: 6px;
+            }
+
+            .abelha {
+                margin-left: 0;
+                font-size: 55px;
+            }
+
+            .foto-grupo {
+                margin-right: 0;
+                width: 110px;
+            }
+
+            .pote {
+                font-size: 55px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <div class="page-wrapper">
-        <!-- Cabeçalho existente -->
-        <header class="navbar-container">
-            <nav class="navbar" aria-label="Navegação principal">
-                <svg class="navbar-bg" viewBox="0 0 1160 88" preserveAspectRatio="none" aria-hidden="true">
-                    <path fill="#fbf0c9" d="
-                        M 44,0
-                        L 820,0
-                        C 865,0 875,24 910,24
-                        C 945,24 955,0 1000,0
-                        L 1116,0
-                        A 44,44 0 0 1 1116,88
-                        L 1000,88
-                        C 955,88 945,64 910,64
-                        C 875,64 865,88 820,88
-                        L 44,88
-                        A 44,44 0 0 1 44,0
-                        Z" />
-                </svg>
 
-                <div class="nav-main">
-                    <a href="index.html" class="logo">
-                        <img src="img/horizontal.svg" alt="Zumbidu">
-                    </a>
+    <header>
+        <div class="logo">🐝 ZUMIBIDU</div>
 
-                    <ul class="nav-links">
-                        <li><a href="index.html">Início</a></li>
-                        <li class="has-dropdown">
-                            <a href="categorias.html">Categorias</a>
-                            <ul class="dropdown-menu">
-                                <li><a href="profissionais.html">Profissionais</a></li>
-                                <li><a href="servicos.html">Serviços</a></li>
-                                <li><a href="clientes.html">Clientes</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="contato.html">Contato</a></li>
-                        <li><a href="sobre.html" aria-current="page">Sobre</a></li>
-                    </ul>
-                </div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Categorias</a>
+            <a href="#">Contato</a>
+            <a href="#">Sobre</a>
+        </nav>
 
-                <a href="login.html" class="nav-login">
-                    <img src="img/colmeia_login.svg" alt="">
-                    <span>Login</span>
-                </a>
-            </nav>
-        </header>
+        <div class="login">🐝 &nbsp; Login</div>
+    </header>
 
-        <main class="sobre-main">
-            <section class="sobre-container" aria-labelledby="sobre-titulo">
-                <h1 class="sobre-titulo" id="sobre-titulo">Sobre nós</h1>
+    <h1>Sobre nós</h1>
 
-                <div class="sobre-abelha">
-                    <img src="img/abelhadif.png" alt="Ilustração de uma abelha com favos dourados">
-                </div>
+    <main class="conteudo">
 
-                <figure class="foto-grupo-placeholder">
-                    <figcaption>Foto do grupo</figcaption>
-                </figure>
+        <section class="parte-superior">
 
-                <article class="card-info card-proposta">
-                    <h2>Nossa proposta</h2>
-                    <p>
-                        O Zumbido surgiu após uma ideia de ajudar pequenos prestadores de serviços a terem maior
-                        facilidade de divulgar seus serviços e encontrarem clientes com maior facilidade. O Zumbido
-                        conecta essas pessoas através de um painel de serviços e avaliações dos usuários e um chat
-                        interativo entre cliente e fornecedor de serviço
-                    </p>
-                </article>
-
-                <div class="sobre-colmeia">
-                    <img src="img/colmeira.jpg" alt="Ilustração aquarelada de uma colmeia">
-                </div>
-
-                <article class="card-info card-equipe">
-                    <h2>Quem somos</h2>
-                    <p>
-                        Nossa equipe, mais conhecida como "Operários", é formada por alunos do curso superior de
-                        <u>TADS</u> (Tecnologia em Análise e Desenvolvimento de Sistemas) do
-                        <u>IFRN Campus Natal - Central</u>. Nosso objetivo é criar o Zumbido para ajudar o máximo de
-                        pessoas por meio do nosso site. A partir dessa proposta, trabalhamos bastante para construir e
-                        melhorar a plataforma até que ela se torne o produto que queremos.
-                    </p>
-                </article>
-            </section>
-        </main>
-
-        <!-- Rodapé existente -->
-        <footer class="site-footer">
-            <div class="footer-content">
-                <p>&copy; 2026 <strong>ZUMBIDU</strong> By Operários. Todos os direitos reservados.</p>
-                <div class="footer-links">
-                    <a href="#termos">Termos de Uso</a>
-                    <a href="#privacidade">Política de Privacidade</a>
-                </div>
+            <div class="abelha">
+                🐝
             </div>
-        </footer>
-    </div>
-</body>
 
+            <div class="foto-grupo">
+                Foto do<br>grupo
+            </div>
+
+        </section>
+
+        <section class="parte-inferior">
+
+            <div class="card">
+                <h2>Nossa proposta</h2>
+
+                <p>
+                    O projeto Zumibidu surgiu com a ideia de criar uma
+                    plataforma que aproxima pessoas e oportunidades.
+                    Nossa proposta é conectar talentos e clientes,
+                    oferecendo praticidade, facilidade e novas
+                    possibilidades de crescimento. Queremos criar
+                    uma comunidade onde todos possam encontrar
+                    soluções e compartilhar conhecimentos.
+                </p>
+            </div>
+
+            <div class="pote">
+                🏺
+            </div>
+
+            <div class="card">
+                <h2>Quem somos</h2>
+
+                <p>
+                    Somos uma equipe apaixonada por inovação,
+                    criatividade e tecnologia. Acreditamos que
+                    juntos podemos construir algo diferente.
+                    Nosso objetivo é desenvolver uma plataforma
+                    acessível e funcional, que facilite a conexão
+                    entre pessoas e serviços, promovendo novas
+                    oportunidades para todos que fazem parte
+                    dessa comunidade.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Zumibidu - Conectando talentos e clientes.
+    </footer>
+
+</body>
 </html>
