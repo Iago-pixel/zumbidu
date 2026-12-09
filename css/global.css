@@ -35,14 +35,16 @@
    ========================================= */
 
 :root {
-    --bg-branco: #FCFBF7;
-    --creme-nav: #FBF0C9;
-    --amarelo-abelha: #F9CC15;
-    --amarelo-mel: #E0B11B;
-    --azul-texto: #29384D;
-    --roxo-rodape: #2C0344;
-    --preto: #1a1a1a;
-    --branco: #FFFFFF;
+  --bg-branco: #FCFBF7;
+  --creme-nav: #FBF0C9;
+  --amarelo-abelha: #F9CC15;
+  --amarelo-mel: #E0B11B;
+  --azul-texto: #29384D;
+  --roxo-rodape: #2C0344;
+  --preto: #1a1a1a;
+  --branco: #FFFFFF;
+  --esmeralda: #047857;
+  --cinza: #8e8e8e;
 }
 
 body {
