@@ -1,11 +1,39 @@
 @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 
+@font-face {
+  font-family: 'Alegreya';
+  src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  src: url('../fonte/alegreya-semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
 * {
   -webkit-font-smoothing: antialiased;
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: "Alegreya-Regular", Georgia, serif;
+  font-family: 'Alegreya', Georgia, serif;
 }
 
 body, html {
@@ -17,27 +45,6 @@ a {
   text-decoration: none;
 }
 
-@font-face {
-  font-family: "Alegreya-Regular";
-  src: url("../fonte/Alegreya/Alegreya-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Alegreya-Medium";
-  src: url("../fonte/Alegreya/Alegreya-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Alegreya-SemiBold";
-  src: url("../fonte/alegreya-semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
-}
-
 /* ================= FUNDO E ESTRUTURA GERAL ================= */
 .cadastro-colmeia {
   display: flex;
@@ -46,8 +53,10 @@ a {
   min-height: 100vh;
   width: 100%;
   background-color: #f9cc15;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='194' viewBox='0 0 112 194'%3E%3Cpath d='M56 0 L112 32.33 L112 97 L56 129.33 L0 97 L0 32.33 Z M56 129.33 L56 194 M0 161.66 L56 194 L112 161.66' fill='none' stroke='%235a1d6d' stroke-width='1' stroke-opacity='0.65'/%3E%3C/svg%3E");
-  background-size: 112px 194px;
+  background-image: url("../imagens/fundo_cadastro.svg");
+  background-size: cover;         /* Preenche a tela inteira sem esticar/distorcer */
+  background-position: center;    /* Centraliza o desenho da colmeia */
+  background-repeat: no-repeat;   /* Não duplica a imagem */
 }
 
 .conteudo-principal {
@@ -63,12 +72,12 @@ a {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 528px;
-  gap: 24px;
-  padding: 38px 48px 34px;
+  max-width: 480px;
+  gap: 20px;
+  padding: 40px 42px 36px;
   background-color: #fffcf4;
-  border-radius: 28px;
-  box-shadow: 0px 20px 64px #2b0b423d;
+  border-radius: 24px;
+  box-shadow: 0px 20px 64px rgba(43, 11, 66, 0.24);
 }
 
 .apresentacao {
@@ -78,19 +87,20 @@ a {
 }
 
 .subtitulo-topo {
-  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-family: 'Alegreya', Georgia, serif;
   font-weight: 700;
   color: #581c87;
   font-size: 11px;
-  letter-spacing: 1.7px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
   line-height: 16px;
 }
 
 .titulo-principal {
-  font-family: "Alegreya-SemiBold", Georgia, serif;
+  font-family: 'Alegreya', Georgia, serif;
   font-weight: 700;
   color: #321343;
-  font-size: 34px;
+  font-size: 32px;
   line-height: 1.2;
 }
 
@@ -103,8 +113,9 @@ a {
 /* ================= ABAS ENTRAR / CRIAR CONTA ================= */
 .navegacao-abas {
   display: flex;
+  align-items: center;
   width: 100%;
-  height: 52px;
+  height: 48px;
   gap: 4px;
   padding: 4px;
   background-color: #efe9f2;
@@ -113,12 +124,13 @@ a {
 
 .aba-item {
   flex: 1;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 10px;
-  font-family: "Alegreya-SemiBold", Georgia, serif;
-  font-weight: 600;
+  border-radius: 9px;
+  font-family: 'Alegreya', Georgia, serif;
+  font-weight: 700;
   font-size: 15px;
   color: #716678;
   transition: all 0.2s ease;
@@ -149,24 +161,23 @@ a {
 }
 
 .campo-grupo label {
-  font-family: "Alegreya-SemiBold", Georgia, serif;
-  font-weight: 600;
+  font-family: 'Alegreya', Georgia, serif;
+  font-weight: 700;
   color: #321343;
   font-size: 13px;
 }
 
 .campo-grupo input {
   width: 100%;
-  height: 54px;
+  height: 48px;
   padding: 0 16px;
   background-color: #ffffff;
   border: 1px solid #ded5e4;
   border-radius: 10px;
-  font-family: "Alegreya-Regular", Georgia, serif;
+  font-family: 'Alegreya', Georgia, serif;
   font-size: 14px;
   color: #321343;
   outline: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .campo-grupo input::placeholder {
@@ -182,6 +193,19 @@ a {
   color: #716678;
   font-size: 12px;
   margin-top: 2px;
+}
+
+.btn-primario {
+  width: 100%;
+  height: 50px;
+  background-color: #581c87;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Alegreya', Georgia, serif;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
 }
 
 /* ================= CHECKBOX DE TERMOS ================= */

@@ -1,86 +1,81 @@
-/* =========================================
-0. IMPORTAÇÃO DE FONTES LOCAIS (BACKUP)
-   ========================================= */
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-    font-weight: 700;
-    font-style: normal;
-}
-
-/* =========================================
-1. IDENTIDADE VISUAL ZUMBIDU
-   ========================================= */
-
-:root {
-    --bg-branco: #FCFBF7;
-    --creme-nav: #FBF0C9;
-    --amarelo-abelha: #F9CC15;
-    --amarelo-mel: #E0B11B;
-    --azul-texto: #29384D;
-    --roxo-rodape: #2C0344;
-    --preto: #1A1A1A;
-    --branco: #FFFFFF;
-}
-
-/* =========================================
-2. RESET E CONFIGURAÇÕES GERAIS
-   ========================================= */
-
+/* ================= RESET E CONFIGURAÇÕES GERAIS ================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: "MinhaFonte";
+    src: url('../fonte/Alegreya.ttf') format('truetype');
+}
+
 html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    background-color: var(--bg-branco);
-    color: var(--preto);
-    font-family: 'Alegreya', Georgia, serif;
+    background-color: #fcfbf7;
+    font-family: 'MinhaFonte', 'Alegreya', Georgia, serif;
+    color: #1a1a1a;
     -webkit-font-smoothing: antialiased;
 }
 
-img {
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Elementos de mídia */
+img,
+picture,
+video,
+canvas,
+svg {
     display: block;
     max-width: 100%;
 }
 
+img,
+video {
+    height: auto;
+}
+
+/* Formulários e botões */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* Links e listas */
 a {
     color: inherit;
     text-decoration: none;
 }
 
-/* =========================================
-3. CABEÇALHO E NAVEGAÇÃO
-   ========================================= */
+ul,
+ol {
+    list-style: none;
+}
 
+/* ================= CABEÇALHO ================= */
 .navbar-container {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    padding: 28px 24px 10px;
+    margin-top: 32px;
+    width: 1160px;
+    max-width: 95vw;
+    filter: drop-shadow(0px 8px 20px rgba(0, 0, 0, 0.05));
     position: relative;
     z-index: 100;
 }
@@ -88,12 +83,11 @@ a {
 .navbar {
     position: relative;
     width: 100%;
-    max-width: 1160px;
     height: 88px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.04));
+    padding: 0 65px 0 95px;
 }
 
 .navbar-bg {
@@ -108,18 +102,19 @@ a {
 .nav-main {
     position: relative;
     z-index: 1;
-    width: 72.5%;
-    height: 100%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 0 36px 0 48px;
+    gap: 85px;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    flex-shrink: 0;
+    transition: opacity 0.2s;
+}
+
+.logo:hover {
+    opacity: 0.85;
 }
 
 .logo img {
@@ -129,29 +124,25 @@ a {
 
 .nav-links {
     display: flex;
-    align-items: center;
-    gap: 54px;
-    list-style: none;
+    gap: 78px;
 }
 
 .nav-links a {
-    font-family: 'Alegreya', Georgia, serif;
-    font-size: 1.05rem;
+    color: #1a1a1a;
+    font-size: 1.2rem;
     font-weight: 500;
-    color: var(--preto);
-    transition: color 0.2s ease;
+    transition: opacity 0.2s;
 }
 
-.nav-links a:hover,
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
 .nav-links a.ativo {
-    color: var(--amarelo-mel);
     font-weight: 700;
 }
 
-/* =========================================
-4. SUBMENU DE CATEGORIAS
-   ========================================= */
-
+/* ================= SUBMENU DE CATEGORIAS ================= */
 .has-dropdown {
     position: relative;
 }
@@ -161,17 +152,25 @@ a {
     top: 100%;
     left: 50%;
     transform: translateX(-50%) translateY(10px);
-    min-width: 170px;
-    padding: 12px 0;
-    background-color: var(--creme-nav);
-    border-radius: 0 0 18px 18px;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
-    list-style: none;
+    background-color: #fbf0c9;
+    min-width: 190px;
+    padding: 10px 0;
+    border-radius: 20px;
+    box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.08);
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    transition: 0.2s ease;
-    z-index: 200;
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    z-index: 10;
+}
+
+.dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -16px;
+    left: 0;
+    width: 100%;
+    height: 16px;
 }
 
 .has-dropdown:hover .dropdown-menu,
@@ -179,7 +178,7 @@ a {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
-    transform: translateX(-50%) translateY(18px);
+    transform: translateX(-50%) translateY(14px);
 }
 
 .dropdown-menu li {
@@ -188,35 +187,30 @@ a {
 
 .dropdown-menu a {
     display: block;
-    padding: 8px 16px;
+    padding: 10px 22px;
+    font-size: 1.05rem;
+    color: #1a1a1a;
     text-align: center;
-    font-size: 0.95rem;
-    font-weight: 500;
+    transition: background-color 0.2s;
 }
 
 .dropdown-menu a:hover {
-    background-color: rgba(224, 177, 27, 0.20);
+    background-color: rgba(224, 177, 27, 0.22);
+    opacity: 1;
 }
 
-/* =========================================
-5. BOTÃO LOGIN
-   ========================================= */
-
+/* ================= BOTÃO LOGIN ================= */
 .nav-login {
     position: relative;
     z-index: 1;
-    width: 16.5%;
-    height: 100%;
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 14px;
-    padding-right: 8px;
-    color: var(--preto);
-    font-family: 'Alegreya', Georgia, serif;
-    font-size: 1.05rem;
+    gap: 24px;
+    color: #1a1a1a;
+    font-family: 'MinhaFonte', 'Alegreya', serif;
     font-weight: 700;
-    transition: transform 0.2s ease;
+    font-size: 1.15rem;
+    transition: transform 0.2s;
 }
 
 .nav-login:hover {
@@ -224,83 +218,75 @@ a {
 }
 
 .nav-login img {
-    height: 36px;
+    height: 46px;
     width: auto;
 }
 
-/* =========================================
-6. CONTEÚDO PRINCIPAL
-   ========================================= */
-
+/* ================= CONTEÚDO PRINCIPAL (AVALIAÇÕES) ================= */
 .main-clientes {
-    width: 100%;
-    max-width: 1160px;
-    margin: 0 auto;
-    padding: 30px 32px 55px;
     flex: 1;
+    width: 1160px;
+    max-width: 95vw;
+    margin: 0 auto;
+    padding: 52px 0 48px;
 }
 
 .topo-secao {
     display: flex;
-    align-items: center;
     justify-content: center;
-    text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 38px;
+}
+
+.topo-textos {
+    text-align: left;
 }
 
 .topo-textos h1 {
-    font-size: 2.3rem;
+    font-size: 2.85rem;
     font-weight: 700;
-    color: var(--azul-texto);
-    line-height: 1.25;
-    margin-bottom: 8px;
+    color: #29384d;
+    line-height: 1.15;
+    margin-bottom: 6px;
+    white-space: nowrap;
 }
 
 .topo-textos p {
-    font-size: 1rem;
-    color: var(--preto);
-    line-height: 1.5;
-    max-width: 550px;
-    margin: 0 auto;
+    font-size: 1.05rem;
+    color: #1a1a1a;
+    line-height: 1.45;
+    max-width: 390px;
+    margin-left: 115px;
 }
 
-.box-selo {
-    display: none;
-}
-
-/* =========================================
-7. CARDS DE AVALIAÇÃO
-   ========================================= */
-
+/* ================= CARDS DE AVALIAÇÃO ================= */
 .grid-avaliacoes {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px 24px;
-    max-width: 850px;
-    margin: 0 auto 28px;
+    grid-template-columns: repeat(2, 340px);
+    justify-content: center;
+    gap: 22px 130px;
+    margin: 0 auto 44px;
 }
 
 .card-cliente {
-    background-color: var(--branco);
-    border: 1px solid #F0E5C8;
-    border-radius: 14px;
-    padding: 16px;
-    min-height: 145px;
+    background-color: #ffffff;
+    border: 1px solid #f0e5c8;
+    border-radius: 16px;
+    padding: 16px 20px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    box-shadow: 0 3px 10px rgba(43, 56, 75, 0.04);
+    box-shadow: 0 3px 10px rgba(43, 56, 75, 0.03);
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .card-cliente:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 16px rgba(43, 56, 75, 0.09);
+    box-shadow: 0 6px 16px rgba(43, 56, 75, 0.08);
 }
 
 .card-header {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     margin-bottom: 10px;
 }
@@ -308,64 +294,70 @@ a {
 .perfil-cliente {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
 }
 
 .avatar-abelha {
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     object-fit: cover;
 }
 
 .nome-cliente {
-    font-size: 1.05rem;
+    font-size: 1.25rem;
     font-weight: 700;
-    color: var(--azul-texto);
+    color: #29384d;
+    line-height: 1.1;
+    margin-bottom: 3px;
 }
 
 .tag-servico {
     display: inline-block;
-    font-size: 0.75rem;
-    background-color: var(--creme-nav);
-    color: var(--preto);
-    padding: 2px 9px;
+    font-size: 0.78rem;
+    background-color: #fbf0c9;
+    color: #1a1a1a;
+    padding: 1px 10px;
     border-radius: 12px;
 }
 
 .nota-badge {
-    background-color: var(--amarelo-abelha);
-    color: var(--preto);
+    background-color: #f9cc15;
+    color: #1a1a1a;
     font-weight: 700;
-    padding: 4px 9px;
+    padding: 3px 10px;
     border-radius: 20px;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
+    margin-top: 2px;
 }
 
 .texto-avaliacao {
-    font-size: 0.88rem;
-    line-height: 1.5;
-    color: var(--azul-texto);
-    margin-bottom: 12px;
+    font-size: 0.86rem;
+    line-height: 1.4;
+    color: #29384d;
+    padding-left: 36px;
+    margin-bottom: 10px;
 }
 
 .data-avaliacao {
+    padding-left: 16px;
     font-size: 0.72rem;
-    color: #777777;
-    border-top: 1px solid #F0E5C8;
-    padding-top: 8px;
+    color: #999999;
 }
 
-/* =========================================
-8. BANNER EXPLORAR SERVIÇOS
-   ========================================= */
+.data-avaliacao span {
+    display: inline-block;
+    border-top: 1px solid #efe4c8;
+    padding-top: 6px;
+    padding-right: 12px;
+}
 
+/* ================= BANNER EXPLORAR SERVIÇOS ================= */
 .banner-convite {
-    max-width: 1000px;
-    margin: 0 auto;
-    background-color: var(--creme-nav);
-    border-radius: 18px;
-    padding: 24px 34px;
+    width: 100%;
+    background-color: #fbf0c9;
+    border-radius: 26px;
+    padding: 28px 65px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -373,92 +365,91 @@ a {
 }
 
 .banner-convite h2 {
-    font-size: 1.45rem;
+    font-size: 1.75rem;
     font-weight: 700;
-    color: var(--azul-texto);
+    color: #29384d;
     margin-bottom: 4px;
 }
 
 .banner-convite p {
-    font-size: 0.95rem;
-    color: var(--preto);
+    font-size: 1.05rem;
+    color: #1a1a1a;
 }
 
 .btn-zumbidu {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--amarelo-abelha);
-    color: var(--preto);
-    border: 1px solid var(--preto);
+    background-color: #f9cc15;
+    color: #1a1a1a;
+    border: 1.5px solid #1a1a1a;
     border-radius: 50px;
-    padding: 11px 24px;
-    font-size: 0.95rem;
+    padding: 11px 28px;
+    font-size: 1.05rem;
     font-weight: 700;
     white-space: nowrap;
     transition: background-color 0.2s, transform 0.2s;
 }
 
 .btn-zumbidu:hover {
-    background-color: var(--amarelo-mel);
+    background-color: #e0b11b;
     transform: translateY(-2px);
 }
 
-/* =========================================
-9. RODAPÉ
-   ========================================= */
-
-.faixa-rodape {
+/* ================= RODAPÉ ================= */
+.site-footer {
     width: 100%;
-    min-height: 60px;
-    padding: 18px 32px;
-    background-color: var(--roxo-rodape);
-    color: var(--branco);
+    background-color: #2c0344;
+    color: #e2e8f0;
+    padding: 20px 55px;
+    font-family: 'MinhaFonte', 'Alegreya', serif;
+    font-size: 0.95rem;
+}
+
+.footer-content {
+    max-width: 1220px;
+    margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 0.85rem;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
-.links-rodape {
+.footer-links {
     display: flex;
-    align-items: center;
     gap: 24px;
 }
 
-.links-rodape a {
-    color: var(--branco);
-    transition: opacity 0.2s ease;
-}
-
-.links-rodape a:hover {
-    opacity: 0.8;
+.footer-links a:hover {
     text-decoration: underline;
 }
 
-/* =========================================
-10. RESPONSIVIDADE
-   ========================================= */
+/* ================= RESPONSIVIDADE ================= */
+@media (max-width: 1050px) {
+    .navbar {
+        padding: 0 36px 0 48px;
+    }
 
-@media (max-width: 960px) {
     .nav-main {
-        padding: 0 20px 0 32px;
+        gap: 40px;
     }
 
     .nav-links {
-        gap: 24px;
+        gap: 32px;
     }
 
-    .nav-links a {
-        font-size: 0.95rem;
+    .grid-avaliacoes {
+        gap: 22px 48px;
     }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 820px) {
     .navbar {
         height: auto;
         flex-direction: column;
         gap: 12px;
+        padding: 0;
         filter: none;
     }
 
@@ -468,45 +459,55 @@ a {
 
     .nav-main {
         width: 100%;
-        background-color: var(--creme-nav);
+        background-color: #fbf0c9;
         border-radius: 24px;
-        padding: 16px;
+        padding: 18px;
         flex-direction: column;
-        gap: 14px;
+        gap: 16px;
     }
 
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 18px;
+        gap: 20px;
     }
 
     .nav-login {
         width: auto;
-        background-color: var(--creme-nav);
+        background-color: #fbf0c9;
         border-radius: 50px;
         padding: 10px 28px;
     }
 
-    .main-clientes {
-        padding: 35px 18px;
+    .topo-textos {
+        text-align: center;
     }
 
     .topo-textos h1 {
-        font-size: 1.8rem;
+        font-size: 2rem;
+        white-space: normal;
+    }
+
+    .topo-textos p {
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .grid-avaliacoes {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 360px);
     }
 
     .banner-convite {
         flex-direction: column;
         text-align: center;
-        padding: 25px 20px;
+        padding: 26px 24px;
     }
 
-    .faixa-rodape {
+    .site-footer {
+        padding: 20px 24px;
+    }
+
+    .footer-content {
         flex-direction: column;
         text-align: center;
         gap: 10px;
