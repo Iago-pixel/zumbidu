@@ -1,95 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/reset.css">
-    <title>Document</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/global.css">
+	<link rel="stylesheet" href="css/profissionais.css">
+	<title>Profissionais | ZUMBIDO</title>
 </head>
+
 <body>
-    <header class="cabecalho">
+	<div class="page-wrapper">
+		<!-- Cabeçalho  -->
+		<header class="navbar-container">
+			<nav class="navbar" aria-label="Navegação Principal">
+				<svg class="navbar-bg" viewBox="0 0 1160 88" preserveAspectRatio="none" aria-hidden="true">
+					<path fill="#fbf0c9" d="
+        M 44,0
+        L 820,0
+        C 865,0 875,24 910,24
+        C 945,24 955,0 1000,0
+        L 1116,0
+        A 44,44 0 0 1 1116,88
+        L 1000,88
+        C 955,88 945,64 910,64
+        C 875,64 865,88 820,88
+        L 44,88
+        A 44,44 0 0 1 44,0
+        Z" />
+				</svg>
 
-        <a href="index.html" class="logo">
-            <!--<img src="imagens/logo.png" alt="Logotipo do ZUMBIDU">-->
-            ZUMBIDU
-        </a>
+				<div class="nav-main">
+					<a href="index.html" class="logo">
+						<img src="imagens/horizontal.svg" alt="Zumbidu" />
+					</a>
 
-        <nav class="menu">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="categorias.html">Categorias</a></li>
-                <li><a href="contato.html" aria-current="page">Contato</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-            </ul>
-        </nav>
+					<ul class="nav-links">
+						<li><a href="index.html">Início</a></li>
 
-        <a href="login.html" class="login">
-            <!--<img src="imagens/colmeia.png" alt="">-->
-            <span>Login</span>
-        </a>
+						<li class="has-dropdown">
+							<a href="categorias.html">Categorias</a>
+							<ul class="dropdown-menu">
+								<li><a href="profissionais.html">Profissionais</a></li>
+								<li><a href="servicos.html">Serviços</a></li>
+								<li><a href="clientes.html">Clientes</a></li>
+							</ul>
+						</li>
 
-    </header>
+						<li><a href="contato.html">Contato</a></li>
+						<li><a href="sobre.html">Sobre</a></li>
+					</ul>
+				</div>
+				<a href="login.html" class="nav-login">
+					<img src="imagens/colmeia_login.svg" alt="Ícone colmeia login" />
+					<span>Login</span>
+				</a>
+			</nav>
+		</header>
 
-    <main>
-        <h1>Profissionais</h1>
-        <article>
-            <img src="imagens/perfil.png" alt="foto de perfil">
-            <h2>José da Silva Souza</h2>
-            <img src="imagens/estrelas.svg" alt="avaliação">
-            <span>9,6 (51)</span>
-            <p>Natal (Rio Grande do Norte) 08499502-3525 Vila do Programador</p>
-            <span><img src="imagens/email.svg" alt="">E-mail verificado</span>
-            <span><img src="imagens/fone.svg" alt="">Número de telefone verificado</span>
-            <span><img src="imagens/chat.svg" alt="">Responde rápitamente</span>
-            <p>
-                Olá, meu nome é José da Silva, trabalho como pintor imobiliário, aplicando massa corrida, látex, esmaltes e verniz. 
-                Pinto porta, portão e janela. Aplico grafito e texturas. Faço também alguns reparos em alvenaria, parte elétrica e
-                hidráulica. Sou honesto e responsável.
-            </p>
-            <p>
-                <strong>Franciele disse:</strong>
-                “Super atencioso, atendeu rapidamente minha solicitação e cobrou um valor honesto pelo serviço.”
-            </p>
-            <p>
-                <img src="imagens/trofeu.svg" alt="">
-                71 vezez contratado aqui na Zumbidu
-            </p>
-            <img src="imagens/casinha.png" alt="casa pintada">
-            <span>1/56</span>
-            <button>Pedir orçamento</button>
-        </article>
-        <article>
-            <img src="imagens/perfil.png" alt="foto de perfil">
-            <h2>José da Silva Souza</h2>
-            <img src="imagens/estrelas.svg" alt="avaliação">
-            <span>9,6 (51)</span>
-            <p>Natal (Rio Grande do Norte) 08499502-3525 Vila do Programador</p>
-            <span><img src="imagens/email.svg" alt="">E-mail verificado</span>
-            <span><img src="imagens/fone.svg" alt="">Número de telefone verificado</span>
-            <span><img src="imagens/chat.svg" alt="">Responde rápitamente</span>
-            <p>
-                Olá, meu nome é José da Silva, trabalho como pintor imobiliário, aplicando massa corrida, látex, esmaltes e verniz. 
-                Pinto porta, portão e janela. Aplico grafito e texturas. Faço também alguns reparos em alvenaria, parte elétrica e
-                hidráulica. Sou honesto e responsável.
-            </p>
-            <p>
-                <strong>Franciele disse:</strong>
-                “Super atencioso, atendeu rapidamente minha solicitação e cobrou um valor honesto pelo serviço.”
-            </p>
-            <p>
-                <img src="imagens/trofeu.svg" alt="">
-                71 vezez contratado aqui na Zumbidu
-            </p>
-            <img src="imagens/casinha.png" alt="casa pintada">
-            <span>1/56</span>
-            <button>Pedir orçamento</button>
-        </article>
-    </main>
+		<main>
+			<h1 class="main-title">Profissionais</h1>
+			<ul class="card-list">
+				<li>
+					<article class="card">
+						<div class="pro-data">
+							<section class="pro-main-data">
+								<img src="imagens/perfil.png" alt="foto de perfil" class="img-perfil">
+								<div class="pro-main-data-right">
+									<h2 class="pro-name">José da Silva Souza</h2>
+									<div class="pro-grade">
+										<img src="imagens/estrelas.svg" alt="avaliação" class="pro-stars">
+										<span class="pro-grade-number">9,6 (51)</span>
+									</div>
+									<p class="pro-address">Natal (Rio Grande do Norte) 08499502-3525 Vila do Programador</p>
+								</div>
+							</section>
+							<section class="temp-fix">
+								<ul class="card-tags">
+									<li>
+										<p class="card-tag tag-dark-green"><img src="imagens/email.svg" alt=""><span>E-mail verificado</span>
+										</p>
+									</li>
+									<li>
+										<p class="card-tag tag-dark-green"><img src="imagens/fone.svg" alt="">Número de telefone verificado</p>
+									</li>
+									<li>
+										<p class="card-tag tag-light-green"><img src="imagens/chat.svg" alt="">Responde rápitamente</p>
+									</li>
+								</ul>
+							</section>
+							<section class="card-description temp-fix">
+								Olá, meu nome é José da Silva, trabalho como pintor imobiliário, aplicando massa corrida, látex,
+								esmaltes e verniz.
+								Pinto porta, portão e janela. Aplico grafito e texturas. Faço também alguns reparos em alvenaria,
+								parte elétrica e
+								hidráulica. Sou honesto e responsável.
+							</section>
+							<section class="card-comment temp-fix">
+								<strong>Franciele disse:</strong>
+								“Super atencioso, atendeu rapidamente minha solicitação e cobrou um valor honesto pelo serviço.”
+							</section>
+							<section class="contracts-count temp-fix">
+								<img src="imagens/trofeu.svg" alt="" class="trophy-icon">
+								<span class="contracts-count-text">71 vezes contratado aqui na Zumbidu</span>
+							</section>
+						</div>
+						<section class="budget-area">
+							<section class="works">
+								<img src="imagens/casinha.png" alt="casa pintada" class="work-img">
+								<span class="works-number">1/56</span>
+							</section>
+							<button class="budget-btn">Pedir orçamento</button>
+						</section>
+					</article>
+				</li>
+				<li>
+					<article class="card">
+						<div class="pro-data">
+							<section class="pro-main-data">
+								<img src="imagens/perfil.png" alt="foto de perfil" class="img-perfil">
+								<div class="pro-main-data-right">
+									<h2 class="pro-name">José da Silva Souza</h2>
+									<div class="pro-grade">
+										<img src="imagens/estrelas.svg" alt="avaliação" class="pro-stars">
+										<span class="pro-grade-number">9,6 (51)</span>
+									</div>
+									<p class="pro-address">Natal (Rio Grande do Norte) 08499502-3525 Vila do Programador</p>
+								</div>
+							</section>
+							<section class="temp-fix">
+								<ul class="card-tags">
+									<li>
+										<p class="card-tag tag-dark-green"><img src="imagens/email.svg" alt=""><span>E-mail verificado</span>
+										</p>
+									</li>
+									<li>
+										<p class="card-tag tag-dark-green"><img src="imagens/fone.svg" alt="">Número de telefone verificado</p>
+									</li>
+									<li>
+										<p class="card-tag tag-light-green"><img src="imagens/chat.svg" alt="">Responde rápitamente</p>
+									</li>
+								</ul>
+							</section>
+							<section class="card-description temp-fix">
+								Olá, meu nome é José da Silva, trabalho como pintor imobiliário, aplicando massa corrida, látex,
+								esmaltes e verniz.
+								Pinto porta, portão e janela. Aplico grafito e texturas. Faço também alguns reparos em alvenaria,
+								parte elétrica e
+								hidráulica. Sou honesto e responsável.
+							</section>
+							<section class="card-comment temp-fix">
+								<strong>Franciele disse:</strong>
+								“Super atencioso, atendeu rapidamente minha solicitação e cobrou um valor honesto pelo serviço.”
+							</section>
+							<section class="contracts-count temp-fix">
+								<img src="imagens/trofeu.svg" alt="" class="trophy-icon">
+								<span class="contracts-count-text">71 vezes contratado aqui na Zumbidu</span>
+							</section>
+						</div>
+						<section class="budget-area">
+							<section class="works">
+								<img src="imagens/casinha.png" alt="casa pintada" class="work-img">
+								<span class="works-number">1/56</span>
+							</section>
+							<button class="budget-btn">Pedir orçamento</button>
+						</section>
+					</article>
+				</li>
+			</ul>
+		</main>
 
-    <footer class="rodape">
-
-        <p>2026. By <em>Operários</em>.</p>
-
-    </footer>
+		<footer class="site-footer">
+			<div class="footer-content">
+				<p>&copy; 2026 <strong>ZUMBIDU</strong> By Operários. Todos os direitos reservados.</p>
+				<div class="footer-links">
+					<a href="#termos">Termos de Uso</a>
+					<a href="#privacidade">Política de Privacidade</a>
+				</div>
+			</div>
+		</footer>
+	</div>
 </body>
+
 </html>
