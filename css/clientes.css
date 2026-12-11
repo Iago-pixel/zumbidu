@@ -222,16 +222,16 @@ ol {
     width: auto;
 }
 
-/* ================= CONTEÚDO PRINCIPAL (AVALIAÇÕES) ================= */
+/* ================= CONTEÚDO PRINCIPAL (MESMA LARGURA DO HEADER) ================= */
 .main-clientes {
     flex: 1;
     width: 1160px;
     max-width: 95vw;
-    margin: 0 auto;
     padding: 52px 0 48px;
 }
 
 .topo-secao {
+    width: 100%;
     display: flex;
     justify-content: center;
     margin-bottom: 38px;
@@ -260,18 +260,19 @@ ol {
 
 /* ================= CARDS DE AVALIAÇÃO ================= */
 .grid-avaliacoes {
+    width: 100%;
     display: grid;
-    grid-template-columns: repeat(2, 340px);
-    justify-content: center;
-    gap: 22px 130px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 64px;
     margin: 0 auto 44px;
 }
 
 .card-cliente {
+    width: 100%;
     background-color: #ffffff;
     border: 1px solid #f0e5c8;
     border-radius: 16px;
-    padding: 16px 20px;
+    padding: 20px 24px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -288,36 +289,36 @@ ol {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .perfil-cliente {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
 }
 
 .avatar-abelha {
-    width: 44px;
-    height: 44px;
+    width: 46px;
+    height: 46px;
     border-radius: 50%;
     object-fit: cover;
 }
 
 .nome-cliente {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
     font-weight: 700;
     color: #29384d;
     line-height: 1.1;
-    margin-bottom: 3px;
+    margin-bottom: 4px;
 }
 
 .tag-servico {
     display: inline-block;
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     background-color: #fbf0c9;
     color: #1a1a1a;
-    padding: 1px 10px;
+    padding: 2px 12px;
     border-radius: 12px;
 }
 
@@ -325,23 +326,23 @@ ol {
     background-color: #f9cc15;
     color: #1a1a1a;
     font-weight: 700;
-    padding: 3px 10px;
+    padding: 4px 12px;
     border-radius: 20px;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     margin-top: 2px;
 }
 
 .texto-avaliacao {
-    font-size: 0.86rem;
-    line-height: 1.4;
+    font-size: 0.96rem;
+    line-height: 1.45;
     color: #29384d;
-    padding-left: 36px;
-    margin-bottom: 10px;
+    padding-left: 60px;
+    margin-bottom: 14px;
 }
 
 .data-avaliacao {
-    padding-left: 16px;
-    font-size: 0.72rem;
+    padding-left: 60px;
+    font-size: 0.78rem;
     color: #999999;
 }
 
@@ -349,7 +350,7 @@ ol {
     display: inline-block;
     border-top: 1px solid #efe4c8;
     padding-top: 6px;
-    padding-right: 12px;
+    padding-right: 16px;
 }
 
 /* ================= BANNER EXPLORAR SERVIÇOS ================= */
@@ -401,13 +402,14 @@ ol {
     width: 100%;
     background-color: #2c0344;
     color: #e2e8f0;
-    padding: 20px 55px;
+    padding: 20px 0;
     font-family: 'MinhaFonte', 'Alegreya', serif;
     font-size: 0.95rem;
 }
 
 .footer-content {
-    max-width: 1220px;
+    width: 1160px;
+    max-width: 95vw;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -440,7 +442,7 @@ ol {
     }
 
     .grid-avaliacoes {
-        gap: 22px 48px;
+        gap: 22px 32px;
     }
 }
 
@@ -494,17 +496,18 @@ ol {
     }
 
     .grid-avaliacoes {
-        grid-template-columns: minmax(0, 360px);
+        grid-template-columns: 1fr;
+    }
+
+    .texto-avaliacao,
+    .data-avaliacao {
+        padding-left: 0;
     }
 
     .banner-convite {
         flex-direction: column;
         text-align: center;
         padding: 26px 24px;
-    }
-
-    .site-footer {
-        padding: 20px 24px;
     }
 
     .footer-content {
