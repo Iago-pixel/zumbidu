@@ -1,48 +1,6 @@
-@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/alegreya-semibold.ttf') format('truetype');
-  font-weight: 600;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-}
-
-* {
-  -webkit-font-smoothing: antialiased;
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Alegreya', Georgia, serif;
-}
-
 body, html {
   height: 100%;
-  background-color: #f9cc15;
-}
-
-a {
-  text-decoration: none;
+  background-color: var(--amarelo-abelha);
 }
 
 /* ================= FUNDO E ESTRUTURA GERAL ================= */
@@ -52,7 +10,7 @@ a {
   justify-content: space-between;
   min-height: 100vh;
   width: 100%;
-  background-color: #f9cc15;
+  background-color: var(--amarelo-abelha);
   background-image: url("../imagens/fundo_cadastro.svg");
   background-size: cover;         /* Preenche a tela inteira sem esticar/distorcer */
   background-position: center;    /* Centraliza o desenho da colmeia */
@@ -89,7 +47,7 @@ a {
 .subtitulo-topo {
   font-family: 'Alegreya', Georgia, serif;
   font-weight: 700;
-  color: #581c87;
+  color: var(--ametista);
   font-size: 11px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -118,7 +76,7 @@ a {
   height: 48px;
   gap: 4px;
   padding: 4px;
-  background-color: #efe9f2;
+  background-color: var(--nevoa);
   border-radius: 12px;
 }
 
@@ -137,12 +95,12 @@ a {
 }
 
 .aba-item:hover {
-  color: #581c87;
+  color: var(--ametista);
 }
 
 .aba-item.ativa {
   background-color: #ffffff;
-  color: #581c87;
+  color: var(--ametista);
   box-shadow: 0px 2px 5px #33143f14;
 }
 
@@ -185,7 +143,7 @@ a {
 }
 
 .campo-grupo input:focus {
-  border-color: #581c87;
+  border-color: var(--ametista);
   box-shadow: 0 0 0 3px rgba(88, 28, 135, 0.12);
 }
 
@@ -198,7 +156,7 @@ a {
 .btn-primario {
   width: 100%;
   height: 50px;
-  background-color: #581c87;
+  background-color: var(--ametista);
   color: #ffffff;
   border: none;
   border-radius: 12px;
@@ -223,13 +181,13 @@ a {
   width: 18px;
   height: 18px;
   margin-top: 1px;
-  accent-color: #581c87;
+  accent-color: var(--ametista);
   border-radius: 4px;
   cursor: pointer;
 }
 
 .consentimento a {
-  color: #581c87;
+  color: var(--ametista);
   text-decoration: underline;
 }
 
@@ -244,7 +202,7 @@ a {
 .btn-primario {
   width: 100%;
   height: 56px;
-  background-color: #581c87;
+  background-color: var(--ametista);
   color: #ffffff;
   border: none;
   border-radius: 12px;
@@ -272,7 +230,7 @@ a {
 .rodape-form a {
   font-family: "Alegreya-SemiBold", Georgia, serif;
   font-weight: 600;
-  color: #581c87;
+  color: var(--ametista);
 }
 
 .rodape-form a:hover {
@@ -288,7 +246,7 @@ a {
   width: 100%;
   min-height: 76px;
   padding: 16px 48px 20px;
-  background-color: #f9cc15;
+  background-color: var(--amarelo-abelha);
 }
 
 /* Transição degradê suave entre a colmeia e o rodapé amarelo sólido */
@@ -312,7 +270,7 @@ a {
 .slogan-rodape {
   font-family: "Alegreya-SemiBold", Georgia, serif;
   font-weight: 700;
-  color: #581c87;
+  color: var(--ametista);
   font-size: 17px;
   white-space: nowrap;
 }

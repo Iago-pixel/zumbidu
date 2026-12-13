@@ -1,43 +1,6 @@
-@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: "Alegreya";
-    src: url("../fonte/alegreya-semibold.ttf") format("truetype");
-    font-weight: 600;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-    font-weight: 700;
-    font-style: normal;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  -webkit-font-smoothing: antialiased;
-}
-
 body, html {
   height: 100%;
-  background-color: #f9cc15;
+  background-color: var(--amarelo-abelha);
   font-family: 'Alegreya', Georgia, serif;
 }
 
@@ -47,7 +10,7 @@ body, html {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-color: #f9cc15;
+  background-color: var(--amarelo-abelha);
   background-image: url('../imagens/fundo_cadastro.svg');
   background-size: cover;         /* Preenche a tela inteira sem esticar/distorcer */
   background-position: center;    /* Centraliza o desenho da colmeia */
@@ -70,7 +33,7 @@ body, html {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
-  color: #581c87;
+  color: var(--ametista);
   text-transform: uppercase;
   margin-bottom: 6px;
 }
@@ -88,7 +51,7 @@ body, html {
   display: flex;
   align-items: center;
   height: 48px;
-  background-color: #efe9f2;
+  background-color: var(--nevoa);
   border-radius: 12px;
   padding: 4px;
   gap: 4px;
@@ -124,7 +87,7 @@ body, html {
 .acessar-minha-conta {
   width: 100%;
   height: 50px;
-  background-color: #581c87;
+  background-color: var(--ametista);
   color: #ffffff;
   border: none;
   border-radius: 12px;
@@ -265,7 +228,7 @@ body, html {
 
 /* Rodapé Amarelo Sólido */
 .footer-colmeia {
-  background-color: #f9cc15;
+  background-color: var(--amarelo-abelha);
   padding: 18px 48px;
   display: flex;
   align-items: center;

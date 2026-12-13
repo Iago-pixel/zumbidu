@@ -1,28 +1,4 @@
 /* Estilos exclusivos da página Sobre nós. */
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
-}
-
 .sobre-main {
     display: flex;
     flex: 1;
@@ -48,7 +24,7 @@
 .sobre-titulo {
     grid-area: titulo;
     align-self: center;
-    color: #1a1a1a;
+    color: var(--preto);
     font-family: 'Alegreya', Georgia, serif;
     font-size: 2.1rem;
     font-weight: 700;
