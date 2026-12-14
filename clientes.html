@@ -2,334 +2,219 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Zumbidu - Avaliações de Clientes</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zumbidu - Clientes</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="img/favamarela.png">
+    <link rel="icon" type="image/png" href="imagens/favamarela.png" />
 
-    <!-- Fonte oficial do projeto -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Fonte oficial do projeto (fallback web) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
     <!-- CSS da página -->
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/clientes.css">
+    <link rel="stylesheet" href="css/clientes.css" />
 </head>
 
 <body>
+    <div class="page-wrapper">
 
-    <!-- =====================================
-    1. CABEÇALHO E NAVEGAÇÃO
-    ====================================== -->
+        <!-- Cabeçalho -->
+        <header class="navbar-container">
+            <nav class="navbar" aria-label="Navegação Principal">
+                <svg class="navbar-bg" viewBox="0 0 1160 88" preserveAspectRatio="none" aria-hidden="true">
+                    <path fill="#fbf0c9" d="
+                        M 44,0
+                        L 820,0
+                        C 865,0 875,24 910,24
+                        C 945,24 955,0 1000,0
+                        L 1116,0
+                        A 44,44 0 0 1 1116,88
+                        L 1000,88
+                        C 955,88 945,64 910,64
+                        C 875,64 865,88 820,88
+                        L 44,88
+                        A 44,44 0 0 1 44,0
+                        Z" />
+                </svg>
 
-    <header class="navbar-container">
-        <nav class="navbar" aria-label="Navegação Principal">
-            <svg class="navbar-bg" viewBox="0 0 1160 88" preserveAspectRatio="none" aria-hidden="true">
-                <path fill="#fbf0c9" d="
-                    M 44,0
-                    L 820,0
-                    C 865,0 875,24 910,24
-                    C 945,24 955,0 1000,0
-                    L 1116,0
-                    A 44,44 0 0 1 1116,88
-                    L 1000,88
-                    C 955,88 945,64 910,64
-                    C 875,64 865,88 820,88
-                    L 44,88
-                    A 44,44 0 0 1 44,0
-                    Z" />
-            </svg>
+                <div class="nav-main">
+                    <a href="index.html" class="logo">
+                        <img src="imagens/horizontal.svg" alt="Zumbidu" />
+                    </a>
 
-            <div class="nav-main">
-                <a href="index.html" class="logo" aria-label="Página inicial Zumbidu">
-                    <img src="img/horizontal.svg" alt="Zumbidu" />
+                    <ul class="nav-links">
+                        <li><a href="index.html">Início</a></li>
+
+                        <li class="has-dropdown">
+                            <a href="categorias.html">Categorias</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="profissionais.html">Profissionais</a></li>
+                                <li><a href="servicos.html">Serviços</a></li>
+                                <li><a href="clientes.html" class="ativo" aria-current="page">Clientes</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+
+                <a href="login.html" class="nav-login">
+                    <img src="imagens/colmeia_login.svg" alt="Ícone colmeia login" />
+                    <span>Login</span>
                 </a>
+            </nav>
+        </header>
 
-                <ul class="nav-links">
-                    <li><a href="index.html">Início</a></li>
+        <!-- Conteúdo Principal -->
+        <main class="main-clientes">
 
-                    <li class="has-dropdown">
-                        <a href="servicos.html" aria-haspopup="true">Categorias</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="profissionais.html">Profissionais</a></li>
-                            <li><a href="servicos.html">Serviços</a></li>
-                            <li><a href="cliente.html" class="ativo" aria-current="page">Avaliações</a></li>
-                        </ul>
-                    </li>
+            <!-- Título da página -->
+            <section class="topo-secao">
+                <div class="topo-textos">
+                    <h1>Quem já contratou na colmeia aprova!</h1>
+                    <p>
+                        Histórias reais de clientes que encontraram profissionais pontuais e com preços acessíveis.
+                    </p>
+                </div>
+            </section>
 
-                    <li><a href="contato.html">Contato</a></li>
-                    <li><a href="index.html#sobre">Sobre</a></li>
-                </ul>
-            </div>
+            <!-- Cards de Avaliações -->
+            <section class="grid-avaliacoes" aria-label="Avaliações dos clientes">
 
-            <a href="login.html" class="nav-login">
-                <img src="img/colmeia_login.svg" alt="Ícone colmeia login" />
-                <span>Login</span>
-            </a>
-        </nav>
-    </header>
-
-
-    <!-- =====================================
-    2. CONTEÚDO PRINCIPAL
-    ====================================== -->
-
-    <main class="main-clientes">
-
-        <!-- Título da página -->
-        <section class="topo-secao">
-
-            <div class="topo-textos">
-                <h1>
-                    Quem já contratou na colmeia aprova!
-                </h1>
-
-                <p>
-                    Histórias reais de clientes que encontraram
-                    profissionais pontuais e com preços acessíveis.
-                </p>
-            </div>
-
-            <!-- Selo da abelha -->
-            <div class="box-selo">
-                <img src="img/abelharajada.png" alt="Abelha símbolo do Zumbidu" class="selo-abelha">
-            </div>
-
-        </section>
-
-
-        <!-- =====================================
-        3. CARDS DE AVALIAÇÕES
-        ====================================== -->
-
-        <section class="grid-avaliacoes" aria-label="Avaliações dos clientes">
-
-            <!-- CARD 1 - THÁRIC -->
-            <article class="card-cliente">
-
-                <div>
-
-                    <div class="card-header">
-
-                        <div class="perfil-cliente">
-
-                            <img src="img/abelhadif.png" alt="Avatar de Tháric" class="avatar-abelha">
-
-                            <div>
-                                <div class="nome-cliente">
-                                    Tháric
+                <!-- CARD 1 - THÁRIC -->
+                <article class="card-cliente">
+                    <div>
+                        <div class="card-header">
+                            <div class="perfil-cliente">
+                                <img src="imagens/abelhadif.png" alt="Avatar de Tháric" class="avatar-abelha" />
+                                <div>
+                                    <div class="nome-cliente">Tháric</div>
+                                    <span class="tag-servico">Elétrica</span>
                                 </div>
-
-                                <span class="tag-servico">
-                                    Elétrica
-                                </span>
                             </div>
-
+                            <span class="nota-badge">★ 5.0</span>
                         </div>
 
-                        <span class="nota-badge">
-                            ★ 5.0
-                        </span>
-
+                        <p class="texto-avaliacao">
+                            "O trabalho do Sérgio foi rápido e eficiente!
+                            Além do serviço, ainda me deu diversas dicas
+                            sobre a elétrica do apto e do que devo evitar fazer..."
+                        </p>
                     </div>
 
-                    <p class="texto-avaliacao">
-                        "O trabalho do Sérgio foi rápido e eficiente!
-                        Além do serviço, ainda me deu diversas dicas
-                        sobre a elétrica do apto e do que devo evitar fazer..."
-                    </p>
+                    <div class="data-avaliacao">
+                        <span>26/11/2021</span>
+                    </div>
+                </article>
 
-                </div>
-
-                <div class="data-avaliacao">
-                    26/11/2021
-                </div>
-
-            </article>
-
-
-            <!-- CARD 2 - PEDRO -->
-            <article class="card-cliente">
-
-                <div>
-
-                    <div class="card-header">
-
-                        <div class="perfil-cliente">
-
-                            <img src="img/abelhadif.png" alt="Avatar de Pedro" class="avatar-abelha">
-
-                            <div>
-                                <div class="nome-cliente">
-                                    Pedro
+                <!-- CARD 2 - PEDRO -->
+                <article class="card-cliente">
+                    <div>
+                        <div class="card-header">
+                            <div class="perfil-cliente">
+                                <img src="imagens/abelhadif.png" alt="Avatar de Pedro" class="avatar-abelha" />
+                                <div>
+                                    <div class="nome-cliente">Pedro</div>
+                                    <span class="tag-servico">Montagem</span>
                                 </div>
-
-                                <span class="tag-servico">
-                                    Montagem
-                                </span>
                             </div>
-
+                            <span class="nota-badge">★ 5.0</span>
                         </div>
 
-                        <span class="nota-badge">
-                            ★ 5.0
-                        </span>
-
+                        <p class="texto-avaliacao">
+                            "Pontual, educado, rápido - tudo que se espera
+                            de um profissional. Fez um excelente trabalho
+                            montando dois armários de banheiro aqui em..."
+                        </p>
                     </div>
 
-                    <p class="texto-avaliacao">
-                        "Pontual, educado, rápido - tudo que se espera
-                        de um profissional. Fez um excelente trabalho
-                        montando dois armários de banheiro aqui em..."
-                    </p>
+                    <div class="data-avaliacao">
+                        <span>24/11/2021</span>
+                    </div>
+                </article>
 
-                </div>
-
-                <div class="data-avaliacao">
-                    24/11/2021
-                </div>
-
-            </article>
-
-
-            <!-- CARD 3 - MÁRCIO -->
-            <article class="card-cliente">
-
-                <div>
-
-                    <div class="card-header">
-
-                        <div class="perfil-cliente">
-
-                            <img src="img/abelhadif.png" alt="Avatar de Márcio" class="avatar-abelha">
-
-                            <div>
-                                <div class="nome-cliente">
-                                    Márcio
+                <!-- CARD 3 - MÁRCIO -->
+                <article class="card-cliente">
+                    <div>
+                        <div class="card-header">
+                            <div class="perfil-cliente">
+                                <img src="imagens/abelhadif.png" alt="Avatar de Márcio" class="avatar-abelha" />
+                                <div>
+                                    <div class="nome-cliente">Márcio</div>
+                                    <span class="tag-servico">Reparo</span>
                                 </div>
-
-                                <span class="tag-servico">
-                                    Reparo
-                                </span>
                             </div>
-
+                            <span class="nota-badge">★ 5.0</span>
                         </div>
 
-                        <span class="nota-badge">
-                            ★ 5.0
-                        </span>
-
+                        <p class="texto-avaliacao">
+                            "Gostei muito do serviço. Foi pontual,
+                            veio equipado, soube esclarecer minhas dúvidas
+                            e achar solução pra uma questão que surgiu na hora..."
+                        </p>
                     </div>
 
-                    <p class="texto-avaliacao">
-                        "Gostei muito do serviço. Foi pontual,
-                        veio equipado, soube esclarecer minhas dúvidas
-                        e achar solução pra uma questão que surgiu na hora..."
-                    </p>
+                    <div class="data-avaliacao">
+                        <span>24/11/2021</span>
+                    </div>
+                </article>
 
-                </div>
-
-                <div class="data-avaliacao">
-                    24/11/2021
-                </div>
-
-            </article>
-
-
-            <!-- CARD 4 - RICARDO -->
-            <article class="card-cliente">
-
-                <div>
-
-                    <div class="card-header">
-
-                        <div class="perfil-cliente">
-
-                            <img src="img/abelhadif.png" alt="Avatar de Ricardo" class="avatar-abelha">
-
-                            <div>
-                                <div class="nome-cliente">
-                                    Ricardo
+                <!-- CARD 4 - RICARDO -->
+                <article class="card-cliente">
+                    <div>
+                        <div class="card-header">
+                            <div class="perfil-cliente">
+                                <img src="imagens/abelhadif.png" alt="Avatar de Ricardo" class="avatar-abelha" />
+                                <div>
+                                    <div class="nome-cliente">Ricardo</div>
+                                    <span class="tag-servico">Hidráulica</span>
                                 </div>
-
-                                <span class="tag-servico">
-                                    Hidráulica
-                                </span>
                             </div>
-
+                            <span class="nota-badge">★ 5.0</span>
                         </div>
 
-                        <span class="nota-badge">
-                            ★ 5.0
-                        </span>
-
+                        <p class="texto-avaliacao">
+                            "Super acessível e ágil! Nos ajudou quando
+                            estava desesperada com o cano vazando água.
+                            Foi muito rápido em atender o pedido e chegar na..."
+                        </p>
                     </div>
 
-                    <p class="texto-avaliacao">
-                        "Super acessível e ágil! Nos ajudou quando
-                        estava desesperada com o cano vazando água.
-                        Foi muito rápido em atender o pedido e chegar na..."
-                    </p>
+                    <div class="data-avaliacao">
+                        <span>23/11/2021</span>
+                    </div>
+                </article>
 
+            </section>
+
+            <!-- Banner de Chamada -->
+            <section class="banner-convite">
+                <div class="texto-convite">
+                    <h2>Precisando de uma mãozinha hoje?</h2>
+                    <p>Encontre um profissional pertinho de você com jeitinho regional.</p>
                 </div>
 
-                <div class="data-avaliacao">
-                    23/11/2021
+                <a href="servicos.html" class="btn-zumbidu">Explorar serviços</a>
+            </section>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p>&copy; 2026 <strong>ZUMBIDU</strong> By Operários. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#termos">Termos de Uso</a>
+                    <a href="#privacidade">Política de Privacidade</a>
                 </div>
-
-            </article>
-
-        </section>
-
-
-        <!-- =====================================
-        4. BANNER DE CHAMADA
-        ====================================== -->
-
-        <section class="banner-convite">
-
-            <div class="texto-convite">
-                <h2>
-                    Precisando de uma mãozinha hoje?
-                </h2>
-
-                <p>
-                    Encontre um profissional pertinho de você
-                    com jeitinho regional.
-                </p>
             </div>
+        </footer>
 
-            <!-- Direciona para a página de serviços -->
-            <a href="servicos.html" class="btn-zumbidu">
-                Explorar Serviços
-            </a>
-
-        </section>
-
-    </main>
-
-
-    <!-- =====================================
-    5. RODAPÉ
-    ====================================== -->
-
-    <footer class="faixa-rodape">
-
-        <p>
-            © 2026 <strong>ZUMBIDU</strong> by Operários. Todos os direitos reservados.
-        </p>
-
-        <div class="links-rodape">
-            <a href="#">Termos de Uso</a>
-            <a href="#">Política de Privacidade</a>
-        </div>
-
-    </footer>
-
+    </div>
 </body>
 
 </html>
