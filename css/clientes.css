@@ -1,15 +1,201 @@
+/* ================= RESET E CONFIGURAÇÕES GERAIS ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "OptimaLocal";
+    src: url('../fonte/Optima.ttf') format('truetype');
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    background-color: #efefef;
+    font-family: 'Optima', 'OptimaLocal', 'Segoe UI', sans-serif;
+    color: #1a1a1a;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+.page-wrapper {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Favos de mel  */
+.bg-favos {
+    position: absolute;
+    right: -10px;
+    top: 215px;
+    width: 650px;
+    height: auto;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Elementos de mídia */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+/* Formulários e botões */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* Links e listas */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* ================= CABEÇALHO ================= */
+.navbar-container {
+    margin-top: 32px;
+    width: 1160px;
+    max-width: 95vw;
+    filter: drop-shadow(0px 6px 16px rgba(0, 0, 0, 0.06));
+    position: relative;
+    z-index: 100;
+}
+
+.navbar {
+    position: relative;
+    width: 100%;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 56px 0 46px;
+}
+
+.navbar-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Botão Entrar à esquerda */
+.nav-login {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #1a1a1a;
+    font-family: 'Optima', 'OptimaLocal', 'Segoe UI', sans-serif;
+    font-weight: 500;
+    font-size: 1.15rem;
+    transition: transform 0.2s;
+}
+
+.nav-login:hover {
+    transform: scale(1.03);
+}
+
+.nav-login img {
+    height: 44px;
+    width: auto;
+}
+
+/* Links centrais + Logo à direita */
+.nav-main {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 68px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 72px;
+}
+
+.nav-links a {
+    color: #1a1a1a;
+    font-size: 1.15rem;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.nav-links a.ativo {
+    font-weight: 800;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    transition: opacity 0.2s;
+}
+
+.logo:hover {
+    opacity: 0.85;
+}
+
+.logo img {
+    height: 44px;
+    width: auto;
+}
+
+/* ================= CONTEÚDO PRINCIPAL (MESMA LARGURA DO HEADER) ================= */
 .main-clientes {
+    position: relative;
+    z-index: 1;
     flex: 1;
     width: 1160px;
     max-width: 95vw;
-    padding: 52px 0 48px;
+    padding: 46px 0 44px;
 }
 
 .topo-secao {
     width: 100%;
     display: flex;
     justify-content: center;
-    margin-bottom: 38px;
+    margin-bottom: 34px;
 }
 
 .topo-textos {
@@ -17,37 +203,37 @@
 }
 
 .topo-textos h1 {
-    font-size: 2.85rem;
+    font-size: 2.75rem;
     font-weight: 700;
     color: var(--azul-texto);
     line-height: 1.15;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
     white-space: nowrap;
 }
 
 .topo-textos p {
-    font-size: 1.05rem;
-    color: var(--preto);
-    line-height: 1.45;
-    max-width: 390px;
+    font-size: 1.02rem;
+    color: #1a1a1a;
+    line-height: 1.4;
+    max-width: 410px;
     margin-left: 115px;
 }
 
-/* ================= CARDS DE AVALIAÇÃO ================= */
+/* ================= CARDS DE AVALIAÇÃO (3 COLUNAS X 2 LINHAS) ================= */
 .grid-avaliacoes {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px 64px;
-    margin: 0 auto 44px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 36px;
+    margin: 0 auto 38px;
 }
 
 .card-cliente {
     width: 100%;
     background-color: #ffffff;
-    border: 1px solid #f0e5c8;
+    border: 1.5px solid #f4dada;
     border-radius: 16px;
-    padding: 20px 24px;
+    padding: 16px 20px 12px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -64,76 +250,79 @@
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
 }
 
 .perfil-cliente {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
 }
 
 .avatar-abelha {
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     object-fit: cover;
+    background-color: #f8ce28;
 }
 
 .nome-cliente {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: var(--azul-texto);
     line-height: 1.1;
-    margin-bottom: 4px;
+    margin-bottom: 3px;
 }
 
 .tag-servico {
     display: inline-block;
-    font-size: 0.82rem;
-    background-color: var(--creme);
+    font-size: 0.76rem;
+    font-weight: 500;
+    background-color: #f6dfdf;
     color: #1a1a1a;
-    padding: 2px 12px;
+    padding: 1px 16px;
     border-radius: 12px;
 }
 
 .nota-badge {
-    background-color: var(--amarelo-abelha);
-    color: var(--preto);
+    background-color: #f8ce28;
+    color: #1a1a1a;
     font-weight: 700;
-    padding: 4px 12px;
+    padding: 3px 12px;
     border-radius: 20px;
-    font-size: 0.9rem;
+    font-size: 0.82rem;
     margin-top: 2px;
 }
 
 .texto-avaliacao {
-    font-size: 0.96rem;
-    line-height: 1.45;
-    color: var(--azul-texto);
-    padding-left: 60px;
-    margin-bottom: 14px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #29384d;
+    padding-left: 34px;
+    margin-bottom: 10px;
 }
 
 .data-avaliacao {
-    padding-left: 60px;
-    font-size: 0.78rem;
-    color: #999999;
+    padding-left: 14px;
+    font-size: 0.72rem;
+    color: #777777;
 }
 
 .data-avaliacao span {
-    display: inline-block;
-    border-top: 1px solid #efe4c8;
+    display: block;
+    border-top: 1px solid #f4dada;
     padding-top: 6px;
-    padding-right: 16px;
 }
 
-/* ================= BANNER EXPLORAR SERVIÇOS ================= */
+/* ================= BANNER EXPLORAR SERVIÇOS (MENOR QUE AS AVALIAÇÕES) ================= */
 .banner-convite {
     width: 100%;
-    background-color: var(--creme);
-    border-radius: 26px;
-    padding: 28px 65px;
+    max-width: 1020px;
+    margin: 0 auto;
+    background-color: #f8ce28;
+    border-radius: 22px;
+    padding: 26px 56px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -141,45 +330,125 @@
 }
 
 .banner-convite h2 {
-    font-size: 1.75rem;
+    font-size: 1.65rem;
     font-weight: 700;
-    color: var(--azul-texto);
-    margin-bottom: 4px;
+    color: #29384d;
+    margin-bottom: 2px;
 }
 
 .banner-convite p {
-    font-size: 1.05rem;
-    color: var(--preto);
+    font-size: 0.98rem;
+    color: #1a1a1a;
 }
 
 .btn-zumbidu {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--amarelo-abelha);
-    color: var(--preto);
-    border: 1.5px solid var(--preto);
+    background-color: #4a126b;
+    color: #ffffff;
+    border: 1.5px solid #1a1a1a;
     border-radius: 50px;
-    padding: 11px 28px;
-    font-size: 1.05rem;
-    font-weight: 700;
+    padding: 10px 28px;
+    font-size: 0.98rem;
+    font-weight: 600;
     white-space: nowrap;
     transition: background-color 0.2s, transform 0.2s;
 }
 
 .btn-zumbidu:hover {
-    background-color: var(--amarelo-mel);
+    background-color: #380c52;
     transform: translateY(-2px);
 }
 
+/* ================= RODAPÉ ================= */
+.site-footer {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    background-color: #2c0344;
+    color: #e2e8f0;
+    padding: 20px 0;
+    font-family: 'Optima', 'OptimaLocal', 'Segoe UI', sans-serif;
+    font-size: 0.95rem;
+}
+
+.footer-content {
+    width: 1160px;
+    max-width: 95vw;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 28px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
 /* ================= RESPONSIVIDADE ================= */
-@media (max-width: 1050px) {
+@media (max-width: 1100px) {
+    .navbar {
+        padding: 0 32px;
+    }
+
+    .nav-main {
+        gap: 32px;
+    }
+
+    .nav-links {
+        gap: 32px;
+    }
+
     .grid-avaliacoes {
-        gap: 22px 32px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 24px;
     }
 }
 
 @media (max-width: 820px) {
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        gap: 12px;
+        padding: 0;
+        filter: none;
+    }
+
+    .navbar-bg,
+    .bg-favos {
+        display: none;
+    }
+
+    .nav-login {
+        width: auto;
+        background-color: #f8ce28;
+        border-radius: 50px;
+        padding: 10px 28px;
+    }
+
+    .nav-main {
+        width: 100%;
+        background-color: #f8ce28;
+        border-radius: 24px;
+        padding: 18px;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
     .topo-textos {
         text-align: center;
     }
