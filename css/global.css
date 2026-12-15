@@ -3,13 +3,6 @@
    ========================================= */
 
 @font-face {
-    font-family: "Optima";
-    src: url('../fonte/optima.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
     font-family: 'Alegreya';
     src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
     font-weight: 400;
@@ -42,7 +35,7 @@
    ========================================= */
 
 :root {
-  --bg-branco: #F1F1F1;
+  --bg-branco: #FCFBF7;
   --creme-nav: #FBF0C9;
   --amarelo-abelha: #F9CC15;
   --amarelo-mel: #E0B11B;
@@ -55,35 +48,13 @@
 }
 
 body {
-    font-family: 'Optima', 'Alegreya', Georgia, serif;
+    font-family: 'Alegreya', Georgia, serif;
     -webkit-font-smoothing: antialiased;
     background-color: var(--bg-branco);
     color: var(--preto);
 }
 
-.main-content {
-    position: relative;
-    z-index: 1;
-}
-
-.favos-bg {
-  position: absolute;
-  top: 75px;
-  left: -100px;
-  width: 420px;
-  height: auto;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.services-grid {
-  position: relative;
-  z-index: 1;
-}
-
 .page-wrapper {
-    position: relative;
-    overflow-x: hidden;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -106,8 +77,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 35px 0 35px;
-    flex-direction: row-reverse;
+    padding: 0 65px 0 95px;
 }
 
 .navbar-bg {
@@ -117,17 +87,14 @@ body {
     height: 100%;
     z-index: 0;
     pointer-events: none;
-    transform: scaleX(-1);
 }
 
 .nav-main {
+    position: relative;
+    z-index: 1;
     display: flex;
-    flex-direction: row-reverse;
     align-items: center;
-    justify-content: space-between;
-    flex: 1;
-    margin-left: 190px;
-    gap: 40px;
+    gap: 85px;
 }
 
 /* Logo horizontal */
@@ -135,7 +102,6 @@ body {
     display: flex;
     align-items: center;
     transition: opacity 0.2s;
-    flex-shrink: 0;
 }
 
 .logo:hover {
@@ -145,13 +111,12 @@ body {
 .logo img {
     height: 38px;
     width: auto;
-    display: block;
 }
 
+/* Links do menu */
 .nav-links {
     display: flex;
-    align-items: center;
-    gap: 35px;
+    gap: 78px;
 }
 
 .nav-links a {
@@ -224,7 +189,6 @@ body {
 
 /* ================= BOTÃO LOGIN ================= */
 .nav-login {
-    flex-shrink: 0;
     position: relative;
     z-index: 1;
     display: flex;
@@ -254,7 +218,6 @@ body {
     padding: 20px 0px;
     font-family: 'MinhaFonte', serif;
     font-size: 0.95rem;
-    z-index: 2;
 }
 
 .footer-content {
