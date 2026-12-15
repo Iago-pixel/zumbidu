@@ -191,6 +191,7 @@ body {
     color: var(--preto);
     opacity: 0;
     animation: aparecer 0.5s ease-in-out forwards;
+    overflow-x: hidden;
 }
 
 @keyframes aparecer {
@@ -203,6 +204,7 @@ body {
 }
 
 .page-wrapper {
+    position: relative;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
