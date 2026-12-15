@@ -3,6 +3,13 @@
    ========================================= */
 
 @font-face {
+    font-family: "Optima";
+    src: url('../fonte/optima.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
     font-family: 'Alegreya';
     src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
     font-weight: 400;
@@ -35,7 +42,7 @@
    ========================================= */
 
 :root {
-  --bg-branco: #FCFBF7;
+  --bg-branco: #F1F1F1;
   --creme-nav: #FBF0C9;
   --amarelo-abelha: #F9CC15;
   --amarelo-mel: #E0B11B;
@@ -48,7 +55,7 @@
 }
 
 body {
-    font-family: 'Alegreya', Georgia, serif;
+    font-family: 'Optima', 'Alegreya', Georgia, serif;
     -webkit-font-smoothing: antialiased;
     background-color: var(--bg-branco);
     color: var(--preto);
@@ -77,7 +84,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 65px 0 95px;
+    padding: 0 35px 0 35px;
+    flex-direction: row-reverse;
 }
 
 .navbar-bg {
@@ -87,14 +95,17 @@ body {
     height: 100%;
     z-index: 0;
     pointer-events: none;
+    transform: scaleX(-1);
 }
 
 .nav-main {
-    position: relative;
-    z-index: 1;
     display: flex;
+    flex-direction: row-reverse;
     align-items: center;
-    gap: 85px;
+    justify-content: space-between;
+    flex: 1;
+    margin-left: 190px;
+    gap: 40px;
 }
 
 /* Logo horizontal */
@@ -102,6 +113,7 @@ body {
     display: flex;
     align-items: center;
     transition: opacity 0.2s;
+    flex-shrink: 0;
 }
 
 .logo:hover {
@@ -111,12 +123,13 @@ body {
 .logo img {
     height: 38px;
     width: auto;
+    display: block;
 }
 
-/* Links do menu */
 .nav-links {
     display: flex;
-    gap: 78px;
+    align-items: center;
+    gap: 35px;
 }
 
 .nav-links a {
@@ -189,6 +202,7 @@ body {
 
 /* ================= BOTÃO LOGIN ================= */
 .nav-login {
+    flex-shrink: 0;
     position: relative;
     z-index: 1;
     display: flex;

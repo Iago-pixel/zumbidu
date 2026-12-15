@@ -1,41 +1,4 @@
 /* =========================================
-0. IMPORTAÇÃO DE FONTES LOCAIS
-   ========================================= */
-
-@font-face {
-    font-family: "MinhaFonte";
-    src: url('../fonte/Alegreya.ttf') format('truetype');
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/alegreya-semibold.ttf') format('truetype');
-    font-weight: 600;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-    font-weight: 700;
-    font-style: normal;
-}
-
-/* =========================================
 1. RESET E CONFIGURAÇÕES GERAIS
    ========================================= */
 
@@ -50,13 +13,6 @@
 html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
-}
-
-body {
-    background-color: #fcfbf7;
-    font-family: 'MinhaFonte', 'Alegreya', Georgia, serif;
-    color: #1a1a1a;
-    -webkit-font-smoothing: antialiased;
 }
 
 .page-wrapper {
@@ -118,7 +74,7 @@ ol {
     position: relative;
     z-index: 50;
     margin-top: 32px;
-    width: 1160px;
+    width: 1372px;
     max-width: 95vw;
     filter: drop-shadow(0px 8px 20px rgba(0, 0, 0, 0.05));
 }
@@ -126,7 +82,7 @@ ol {
 .navbar {
     position: relative;
     width: 100%;
-    height: 88px;
+    height: 95px;
     display: flex;
     align-items: center;
     justify-content: space-between;
