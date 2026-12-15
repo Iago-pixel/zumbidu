@@ -3,31 +3,166 @@
    ========================================= */
 
 @font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-    font-weight: 400;
+    font-family: "Optima Nova";
+    src: url("../fonte/Optima_Nova/OptimaNovaLTProBlack.otf") format('opentype');
+    font-weight: 900;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-    font-weight: 500;
+    font-family: "Optima Nova";
+    src: url("../fonte/Optima_Nova/OptimaNovaLTProDemi.otf") format('opentype');
+    font-weight: 600;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-  font-family: "Alegreya";
-  src: url("../fonte/alegreya-semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
+    font-family: "Optima Nova";
+    src: url("../fonte/Optima_Nova/OptimaNovaLTProDemiCond.otf") format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: condensed;
+    font-display: swap;
 }
 
 @font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
+    font-family: "Optima Nova";
+    src: url("../fonte/Optima_Nova/OptimaNovaLTProDemiItalic.otf") format('opentype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Optima Nova";
+    src: url("../fonte/Optima_Nova/OptimaNovaLTProBold.otf") format('opentype');
     font-weight: 700;
     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Optima Nova";
+    src: url("../fonte/Optima_Nova/OptimaNovaLTProBlackItalic.otf") format('opentype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProBoldCond.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-stretch: condensed;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProBoldItalic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProCondensed.otf') format('opentype');
+    font-style: normal;
+    font-stretch: condensed;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProItalic.otf') format('opentype');
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProLight.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProLightCond.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-stretch: condensed;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProLightItalic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProMedium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProMediumCond.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-stretch: condensed;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProMediumIta.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProMediumIta.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProRegular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova';
+    src: url('../fonte/Optima_Nova/OptimaNovaLTProRegular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Optima Nova Titling';
+    src: url('/fonts/OptimaNovaLTProTitlingInit.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
 
 /* =========================================
@@ -50,7 +185,7 @@
 }
 
 body {
-    font-family: 'Alegreya', Georgia, serif;
+    font-family: "Optima Nova", "Segoe UI", "Candara", "Arial", sans-serif;
     -webkit-font-smoothing: antialiased;
     background-color: var(--bg-branco);
     color: var(--preto);
@@ -78,9 +213,10 @@ body {
 /* ================= CABEÇALHO ================= */
 .navbar-container {
     margin-top: 32px;
-    width: 1160px;
+    width: 1372px;
     max-width: 95vw;
     filter: drop-shadow(0px 8px 20px rgba(0, 0, 0, 0.05));
+    background-image: url("../imagens/fundo-header.svg");
 }
 
 .navbar {
@@ -90,7 +226,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 65px 0 95px;
+    padding: 0 65px 0 45px;
 }
 
 .navbar-bg {
@@ -129,7 +265,7 @@ body {
 /* Links do menu */
 .nav-links {
     display: flex;
-    gap: 78px;
+    gap: 90px;
 }
 
 .nav-links a {
@@ -143,74 +279,14 @@ body {
     opacity: 0.7;
 }
 
-/* ================= SUBMENU DE CATEGORIAS ================= */
-.has-dropdown {
-    position: relative;
-}
-
-.dropdown-menu {
-    position: absolute;
-    top: 100%;
-    left: 50%;
-    transform: translateX(-50%) translateY(10px);
-    background-color: var(--creme);
-    min-width: 190px;
-    padding: 10px 0;
-    border-radius: 20px;
-    box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.08);
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
-    z-index: 10;
-}
-
-.dropdown-menu::before {
-    content: "";
-    position: absolute;
-    top: -16px;
-    left: 0;
-    width: 100%;
-    height: 16px;
-}
-
-.has-dropdown:hover .dropdown-menu,
-.has-dropdown:focus-within .dropdown-menu {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-    transform: translateX(-50%) translateY(14px);
-}
-
-.dropdown-menu li {
-    width: 100%;
-}
-
-.dropdown-menu a {
-    display: block;
-    padding: 10px 22px;
-    font-size: 1.05rem;
-    color: var(--preto);
-    text-align: center;
-    transition: background-color 0.2s;
-}
-
-.dropdown-menu a:hover {
-    background-color: rgba(224, 177, 27, 0.22);
-    opacity: 1;
-}
-
 /* ================= BOTÃO LOGIN ================= */
 .nav-login {
     position: relative;
     z-index: 1;
     display: flex;
     align-items: center;
-    gap: 24px;
-    color: var(--preto);
-    font-family: 'MinhaFonte', serif;
-    font-weight: 700;
-    font-size: 1.15rem;
+    gap: 15px;
+    font-size: 20px;
     transition: transform 0.2s;
 }
 
@@ -219,7 +295,7 @@ body {
 }
 
 .nav-login img {
-    height: 46px;
+    height: 70px;
     width: auto;
 }
 
@@ -234,7 +310,7 @@ body {
 }
 
 .footer-content {
-    width: 1160px;
+    width: 1372px;
     max-width: 95vw;
     margin: 0 auto;
     display: flex;
