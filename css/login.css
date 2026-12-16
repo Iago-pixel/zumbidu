@@ -2,7 +2,6 @@ body,
 html {
     height: 100%;
     background-color: var(--amarelo-abelha);
-    font-family: 'Alegreya', Georgia, serif;
 }
 
 /* Container Principal com Fundo de Colmeia */
