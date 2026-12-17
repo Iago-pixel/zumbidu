@@ -49,7 +49,6 @@ html {
 }
 
 .subtitulo-topo {
-    font-family: 'Alegreya', Georgia, serif;
     font-weight: 700;
     color: var(--ametista);
     font-size: 11px;
@@ -59,7 +58,6 @@ html {
 }
 
 .titulo-principal {
-    font-family: 'Alegreya', Georgia, serif;
     font-weight: 700;
     color: #321343;
     font-size: 32px;
@@ -91,7 +89,6 @@ html {
     align-items: center;
     justify-content: center;
     border-radius: 9px;
-    font-family: 'Alegreya', Georgia, serif;
     font-weight: 700;
     font-size: 15px;
     color: #716678;
@@ -123,7 +120,6 @@ html {
 }
 
 .campo-grupo label {
-    font-family: 'Alegreya', Georgia, serif;
     font-weight: 700;
     color: #321343;
     font-size: 13px;
@@ -136,7 +132,6 @@ html {
     background-color: #ffffff;
     border: 1px solid #ded5e4;
     border-radius: 10px;
-    font-family: 'Alegreya', Georgia, serif;
     font-size: 14px;
     color: #321343;
     outline: none;
@@ -164,7 +159,6 @@ html {
     color: #ffffff;
     border: none;
     border-radius: 12px;
-    font-family: 'Alegreya', Georgia, serif;
     font-weight: 700;
     font-size: 15px;
     cursor: pointer;
@@ -210,7 +204,6 @@ html {
     color: #ffffff;
     border: none;
     border-radius: 12px;
-    font-family: "Alegreya-SemiBold", Georgia, serif;
     font-weight: 600;
     font-size: 15px;
     cursor: pointer;
@@ -232,7 +225,6 @@ html {
 }
 
 .rodape-form a {
-    font-family: "Alegreya-SemiBold", Georgia, serif;
     font-weight: 600;
     color: var(--ametista);
 }
@@ -272,7 +264,6 @@ html {
 }
 
 .slogan-rodape {
-    font-family: "Alegreya-SemiBold", Georgia, serif;
     font-weight: 700;
     color: var(--ametista);
     font-size: 17px;

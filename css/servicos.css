@@ -121,11 +121,11 @@ CONTEÚDO PRINCIPAL (SERVIÇOS)
 
 .card-rating .score {
     font-weight: 700;
-    color: #1a1a1a;
+    color: var(--preto);
 }
 
 .card-rating .star {
-    color: #f9cc15;
+    color: var(--amarelo-abelha);
     font-size: 0.95rem;
 }
 
@@ -139,7 +139,7 @@ CONTEÚDO PRINCIPAL (SERVIÇOS)
 }
 
 .card-price strong {
-    color: #1a1a1a;
+    color: var(--preto);
     font-weight: 700;
 }
 

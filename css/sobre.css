@@ -25,7 +25,6 @@
     grid-area: titulo;
     align-self: center;
     color: var(--preto);
-    font-family: 'Alegreya', Georgia, serif;
     font-size: 2.1rem;
     font-weight: 700;
     line-height: 1.2;
@@ -73,7 +72,6 @@
 .card-info h2 {
     margin: 0 0 18px;
     color: #c8a951;
-    font-family: 'Alegreya', Georgia, serif;
     font-size: 1.55rem;
     font-weight: 500;
     line-height: 1.2;
@@ -81,7 +79,6 @@
 }
 
 .card-info p {
-    font-family: 'Alegreya', Georgia, serif;
     font-size: 0.88rem;
     line-height: 1.5;
     text-transform: uppercase;
