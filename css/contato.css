@@ -52,7 +52,7 @@
     position: relative;
     flex: 1;
     min-width: 0;
-    background-color: var(--creme);
+    background-color: #FBF0C9;
     color: var(--azul-texto);
     border-radius: 24px;
     padding: 40px;

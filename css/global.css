@@ -171,11 +171,10 @@
 
 :root {
   --bg-branco: #F1F1F1;
-  --creme: #FBF0C9;
-  --amarelo-abelha: #F9CC15;
-  --amarelo-mel: #E0B11B;
-  --azul-texto: #29384D;
-  --roxo-rodape: #2C0344;
+  --amarelo-abelha: #FACC15;
+  --amarelo-mel: #BC9910;
+  --azul-texto: #2E3E58;
+  --roxo-rodape: #2C0E44;
   --preto: #1a1a1a;
   --branco: #FFFFFF;
   --esmeralda: #047857;
@@ -343,7 +342,7 @@ body {
     .navbar {
         height: auto;
         padding: 20px;
-        background-color: var(--creme);
+        background-color: #FBF0C9;
         border-radius: 24px;
         display: grid;
         grid-template-columns: 1fr auto;
