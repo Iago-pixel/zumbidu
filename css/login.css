@@ -1,286 +1,247 @@
-@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: "Alegreya";
-    src: url("../fonte/alegreya-semibold.ttf") format("truetype");
-    font-weight: 600;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Alegreya';
-    src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-    font-weight: 700;
-    font-style: normal;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  -webkit-font-smoothing: antialiased;
-}
-
-body, html {
-  height: 100%;
-  background-color: #f9cc15;
-  font-family: 'Alegreya', Georgia, serif;
+body,
+html {
+    height: 100%;
+    background-color: var(--amarelo-abelha);
 }
 
 /* Container Principal com Fundo de Colmeia */
 .login-colmeia {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  background-color: #f9cc15;
-  background-image: url('../imagens/fundo_cadastro.svg');
-  background-size: cover;         /* Preenche a tela inteira sem esticar/distorcer */
-  background-position: center;    /* Centraliza o desenho da colmeia */
-  background-repeat: no-repeat;   /* Não duplica a imagem */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--amarelo-abelha);
+    background-image: url('../imagens/fundo_cadastro.svg');
+    background-size: cover;
+    /* Preenche a tela inteira sem esticar/distorcer */
+    background-position: center;
+    /* Centraliza o desenho da colmeia */
+    background-repeat: no-repeat;
+    /* Não duplica a imagem */
 }
 
 /* Cartão Central Branco (Mesmo tamanho do Cadastro) */
 .cadastro-formulrio {
-  background-color: #fffcf4;
-  width: 100%;
-  max-width: 480px;
-  margin: auto;
-  padding: 40px 42px 36px;
-  border-radius: 24px;
-  box-shadow: 0 20px 64px rgba(43, 11, 66, 0.24);
+    background-color: #fffcf4;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    padding: 40px 42px 36px;
+    border-radius: 24px;
+    box-shadow: 0 20px 64px rgba(43, 11, 66, 0.24);
 }
 
 /* Cabeçalho do Card */
 .apresentao .text-wrapper {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  color: #581c87;
-  text-transform: uppercase;
-  margin-bottom: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--ametista);
+    text-transform: uppercase;
+    margin-bottom: 6px;
 }
 
 .apresentao .volte {
-  font-size: 32px;
-  font-weight: 700;
-  color: #321343;
-  line-height: 1.2;
-  margin-bottom: 24px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #321343;
+    line-height: 1.2;
+    margin-bottom: 24px;
 }
 
 /* Seletor Entrar / Criar Conta */
 .navegao-entrar-e {
-  display: flex;
-  align-items: center;
-  height: 48px;
-  background-color: #efe9f2;
-  border-radius: 12px;
-  padding: 4px;
-  gap: 4px;
-  margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    height: 48px;
+    background-color: var(--nevoa);
+    border-radius: 12px;
+    padding: 4px;
+    gap: 4px;
+    margin-bottom: 22px;
 }
 
-.navegao-entrar-e > div {
-  flex: 1;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9px;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
+.navegao-entrar-e>div {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 /* Campos do Formulário */
 .campo-senha {
-  width: 100%;
-  height: 48px;
-  padding: 0 16px;
-  border: 1px solid #ded5e4;
-  border-radius: 10px;
-  background-color: #ffffff;
-  font-family: 'Alegreya', Georgia, serif;
-  font-size: 14px;
-  color: #321343;
-  outline: none;
+    width: 100%;
+    height: 48px;
+    padding: 0 16px;
+    border: 1px solid #ded5e4;
+    border-radius: 10px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #321343;
+    outline: none;
 }
 
 .acessar-minha-conta {
-  width: 100%;
-  height: 50px;
-  background-color: #581c87;
-  color: #ffffff;
-  border: none;
-  border-radius: 12px;
-  font-family: 'Alegreya', Georgia, serif;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
+    width: 100%;
+    height: 50px;
+    background-color: var(--ametista);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 .navegao-entrar-e .entrar {
-  background-color: #ffffff;
-  color: #5b2178;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    background-color: #ffffff;
+    color: #5b2178;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 .navegao-entrar-e .criar-conta a {
-  text-decoration: none;
-  color: #5b2178;
-  display: block;
+    text-decoration: none;
+    color: #5b2178;
+    display: block;
 }
 
 /* Botão Google */
 .btn-google {
-  width: 100%;
-  height: 44px;
-  background-color: #ffffff;
-  border: 1.5px solid #f7ce3e;
-  border-radius: 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: background-color 0.2s;
+    width: 100%;
+    height: 44px;
+    background-color: #ffffff;
+    border: 1.5px solid #f7ce3e;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
 }
 
 .btn-google:hover {
-  background-color: #fffdf5;
+    background-color: #fffdf5;
 }
 
 /* Duas linhas divisórias */
 .divisor-google {
-  display: flex;
-  justify-content: space-between;
-  gap: 64px;
-  margin: 14px 0 18px;
+    display: flex;
+    justify-content: space-between;
+    gap: 64px;
+    margin: 14px 0 18px;
 }
 
 .divisor-google span {
-  flex: 1;
-  height: 1.5px;
-  background-color: #8c7b96;
+    flex: 1;
+    height: 1.5px;
+    background-color: #8c7b96;
 }
 
 /* Campos do Formulário */
 .dados-de-cadastro {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .senha {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
 }
 
 .text-wrapper-2 {
-  font-size: 13px;
-  font-weight: 700;
-  color: #2c1438;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2c1438;
 }
 
 .campo-senha {
-  width: 100%;
-  height: 44px;
-  padding: 0 14px;
-  border: 1px solid #e2dfe6;
-  border-radius: 8px;
-  background-color: #ffffff;
-  font-family: 'Alegreya', Georgia, serif;
-  font-size: 14px;
-  color: #2c1438;
-  outline: none;
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid #e2dfe6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #2c1438;
+    outline: none;
 }
 
 .campo-senha::placeholder {
-  color: #8d8a94;
+    color: #8d8a94;
 }
 
 .campo-senha:focus {
-  border-color: #5b2178;
+    border-color: #5b2178;
 }
 
 .p {
-  font-size: 11px;
-  color: #777380;
-  margin-top: -6px;
+    font-size: 11px;
+    color: #777380;
+    margin-top: -6px;
 }
 
 /* Botão Principal e Recuperar Senha */
 .aes-de-cadastro {
-  margin-top: 8px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
 }
 
 .acessar-minha-conta {
-  width: 100%;
-  height: 46px;
-  background-color: #5b1d78;
-  color: #ffffff;
-  border: none;
-  border-radius: 10px;
-  font-family: 'Alegreya', Georgia, serif;
-  font-size: 14px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background-color 0.2s;
+    width: 100%;
+    height: 46px;
+    background-color: #5b1d78;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
 }
 
 .acessar-minha-conta:hover {
-  background-color: #481560;
+    background-color: #481560;
 }
 
 .j-tem-uma-conta {
-  font-size: 12px;
-  color: #6f6b78;
+    font-size: 12px;
+    color: #6f6b78;
 }
 
 .entrar-2 {
-  color: #5b1d78;
-  font-weight: 700;
-  text-decoration: none;
-  margin-left: 4px;
+    color: #5b1d78;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 4px;
 }
 
 /* Rodapé Amarelo Sólido */
 .footer-colmeia {
-  background-color: #f9cc15;
-  padding: 18px 48px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+    background-color: var(--amarelo-abelha);
+    padding: 18px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .footer-colmeia .img {
-  height: 36px;
-  width: auto;
-  display: block;
+    height: 36px;
+    width: auto;
+    display: block;
 }
 
 .footer-colmeia .text-wrapper-4 {
-  font-family: 'Alegreya', Georgia, serif;
-  font-size: 16px;
-  font-weight: 700;
-  color: #4b1863;
+    font-size: 16px;
+    font-weight: 700;
+    color: #4b1863;
 }

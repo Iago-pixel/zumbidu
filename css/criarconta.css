@@ -1,318 +1,271 @@
-@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/Alegreya/Alegreya-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/Alegreya/Alegreya-Medium.ttf') format('truetype');
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/alegreya-semibold.ttf') format('truetype');
-  font-weight: 600;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Alegreya';
-  src: url('../fonte/Alegreya/Alegreya-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-}
-
-* {
-  -webkit-font-smoothing: antialiased;
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Alegreya', Georgia, serif;
-}
-
-body, html {
-  height: 100%;
-  background-color: #f9cc15;
-}
-
-a {
-  text-decoration: none;
+body,
+html {
+    height: 100%;
+    background-color: var(--amarelo-abelha);
 }
 
 /* ================= FUNDO E ESTRUTURA GERAL ================= */
 .cadastro-colmeia {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 100vh;
-  width: 100%;
-  background-color: #f9cc15;
-  background-image: url("../imagens/fundo_cadastro.svg");
-  background-size: cover;         /* Preenche a tela inteira sem esticar/distorcer */
-  background-position: center;    /* Centraliza o desenho da colmeia */
-  background-repeat: no-repeat;   /* Não duplica a imagem */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--amarelo-abelha);
+    background-image: url("../imagens/fundo_cadastro.svg");
+    background-size: cover;
+    /* Preenche a tela inteira sem esticar/distorcer */
+    background-position: center;
+    /* Centraliza o desenho da colmeia */
+    background-repeat: no-repeat;
+    /* Não duplica a imagem */
 }
 
 .conteudo-principal {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 48px 16px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 16px;
 }
 
 /* ================= CARTÃO DE CADASTRO ================= */
 .cadastro-formulario {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 480px;
-  gap: 20px;
-  padding: 40px 42px 36px;
-  background-color: #fffcf4;
-  border-radius: 24px;
-  box-shadow: 0px 20px 64px rgba(43, 11, 66, 0.24);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 480px;
+    gap: 20px;
+    padding: 40px 42px 36px;
+    background-color: #fffcf4;
+    border-radius: 24px;
+    box-shadow: 0px 20px 64px rgba(43, 11, 66, 0.24);
 }
 
 .apresentacao {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
 }
 
 .subtitulo-topo {
-  font-family: 'Alegreya', Georgia, serif;
-  font-weight: 700;
-  color: #581c87;
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  line-height: 16px;
+    font-weight: 700;
+    color: var(--ametista);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    line-height: 16px;
 }
 
 .titulo-principal {
-  font-family: 'Alegreya', Georgia, serif;
-  font-weight: 700;
-  color: #321343;
-  font-size: 32px;
-  line-height: 1.2;
+    font-weight: 700;
+    color: #321343;
+    font-size: 32px;
+    line-height: 1.2;
 }
 
 .descricao-topo {
-  color: #716678;
-  font-size: 14px;
-  line-height: 20px;
+    color: #716678;
+    font-size: 14px;
+    line-height: 20px;
 }
 
 /* ================= ABAS ENTRAR / CRIAR CONTA ================= */
 .navegacao-abas {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  height: 48px;
-  gap: 4px;
-  padding: 4px;
-  background-color: #efe9f2;
-  border-radius: 12px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 48px;
+    gap: 4px;
+    padding: 4px;
+    background-color: var(--nevoa);
+    border-radius: 12px;
 }
 
 .aba-item {
-  flex: 1;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9px;
-  font-family: 'Alegreya', Georgia, serif;
-  font-weight: 700;
-  font-size: 15px;
-  color: #716678;
-  transition: all 0.2s ease;
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 15px;
+    color: #716678;
+    transition: all 0.2s ease;
 }
 
 .aba-item:hover {
-  color: #581c87;
+    color: var(--ametista);
 }
 
 .aba-item.ativa {
-  background-color: #ffffff;
-  color: #581c87;
-  box-shadow: 0px 2px 5px #33143f14;
+    background-color: #ffffff;
+    color: var(--ametista);
+    box-shadow: 0px 2px 5px #33143f14;
 }
 
 /* ================= CAMPOS DO FORMULÁRIO ================= */
 .formulario-campos {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
 }
 
 .campo-grupo {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
 }
 
 .campo-grupo label {
-  font-family: 'Alegreya', Georgia, serif;
-  font-weight: 700;
-  color: #321343;
-  font-size: 13px;
+    font-weight: 700;
+    color: #321343;
+    font-size: 13px;
 }
 
 .campo-grupo input {
-  width: 100%;
-  height: 48px;
-  padding: 0 16px;
-  background-color: #ffffff;
-  border: 1px solid #ded5e4;
-  border-radius: 10px;
-  font-family: 'Alegreya', Georgia, serif;
-  font-size: 14px;
-  color: #321343;
-  outline: none;
+    width: 100%;
+    height: 48px;
+    padding: 0 16px;
+    background-color: #ffffff;
+    border: 1px solid #ded5e4;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #321343;
+    outline: none;
 }
 
 .campo-grupo input::placeholder {
-  color: #716678;
+    color: #716678;
 }
 
 .campo-grupo input:focus {
-  border-color: #581c87;
-  box-shadow: 0 0 0 3px rgba(88, 28, 135, 0.12);
+    border-color: var(--ametista);
+    box-shadow: 0 0 0 3px rgba(88, 28, 135, 0.12);
 }
 
 .dica-senha {
-  color: #716678;
-  font-size: 12px;
-  margin-top: 2px;
+    color: #716678;
+    font-size: 12px;
+    margin-top: 2px;
 }
 
 .btn-primario {
-  width: 100%;
-  height: 50px;
-  background-color: #581c87;
-  color: #ffffff;
-  border: none;
-  border-radius: 12px;
-  font-family: 'Alegreya', Georgia, serif;
-  font-weight: 700;
-  font-size: 15px;
-  cursor: pointer;
+    width: 100%;
+    height: 50px;
+    background-color: var(--ametista);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
 }
 
 /* ================= CHECKBOX DE TERMOS ================= */
 .consentimento {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  cursor: pointer;
-  font-size: 12px;
-  line-height: 17.4px;
-  color: #716678;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 17.4px;
+    color: #716678;
 }
 
 .consentimento input[type="checkbox"] {
-  width: 18px;
-  height: 18px;
-  margin-top: 1px;
-  accent-color: #581c87;
-  border-radius: 4px;
-  cursor: pointer;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    accent-color: var(--ametista);
+    border-radius: 4px;
+    cursor: pointer;
 }
 
 .consentimento a {
-  color: #581c87;
-  text-decoration: underline;
+    color: var(--ametista);
+    text-decoration: underline;
 }
 
 /* ================= BOTÃO E LINK DE LOGIN ================= */
 .acoes-cadastro {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin-top: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 4px;
 }
 
 .btn-primario {
-  width: 100%;
-  height: 56px;
-  background-color: #581c87;
-  color: #ffffff;
-  border: none;
-  border-radius: 12px;
-  font-family: "Alegreya-SemiBold", Georgia, serif;
-  font-weight: 600;
-  font-size: 15px;
-  cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.15s ease;
+    width: 100%;
+    height: 56px;
+    background-color: var(--ametista);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 .btn-primario:hover {
-  background-color: #46156d;
+    background-color: #46156d;
 }
 
 .btn-primario:active {
-  transform: scale(0.99);
+    transform: scale(0.99);
 }
 
 .rodape-form {
-  text-align: center;
-  font-size: 13px;
-  color: #716678;
+    text-align: center;
+    font-size: 13px;
+    color: #716678;
 }
 
 .rodape-form a {
-  font-family: "Alegreya-SemiBold", Georgia, serif;
-  font-weight: 600;
-  color: #581c87;
+    font-weight: 600;
+    color: var(--ametista);
 }
 
 .rodape-form a:hover {
-  text-decoration: underline;
+    text-decoration: underline;
 }
 
 /* ================= RODAPÉ DA PÁGINA ================= */
 .rodape-pagina {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  min-height: 76px;
-  padding: 16px 48px 20px;
-  background-color: #f9cc15;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 76px;
+    padding: 16px 48px 20px;
+    background-color: var(--amarelo-abelha);
 }
 
 /* Transição degradê suave entre a colmeia e o rodapé amarelo sólido */
 .rodape-pagina::before {
-  content: "";
-  position: absolute;
-  top: -36px;
-  left: 0;
-  width: 100%;
-  height: 36px;
-  background: linear-gradient(to bottom, rgba(249, 204, 21, 0) 0%, #f9cc15 100%);
-  pointer-events: none;
+    content: "";
+    position: absolute;
+    top: -36px;
+    left: 0;
+    width: 100%;
+    height: 36px;
+    background: linear-gradient(to bottom, rgba(249, 204, 21, 0) 0%, #f9cc15 100%);
+    pointer-events: none;
 }
 
 .logo-rodape {
-  height: 38px;
-  width: auto;
-  display: block;
+    height: 38px;
+    width: auto;
+    display: block;
 }
 
 .slogan-rodape {
-  font-family: "Alegreya-SemiBold", Georgia, serif;
-  font-weight: 700;
-  color: #581c87;
-  font-size: 17px;
-  white-space: nowrap;
+    font-weight: 700;
+    color: var(--ametista);
+    font-size: 17px;
+    white-space: nowrap;
 }

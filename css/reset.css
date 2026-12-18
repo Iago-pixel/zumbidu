@@ -9,28 +9,6 @@
     box-sizing: border-box;
 }
 
-@font-face {
-  font-family: "Alegreya-Regular";
-  src: url("../fonte/Alegreya/Alegreya-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Alegreya-Medium";
-  src: url("../fonte/Alegreya/Alegreya-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Alegreya-SemiBold";
-  src: url("../fonte/alegreya-semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
-}
-
-
 /* Configurações gerais */
 html {
     scroll-behavior: smooth;
@@ -68,6 +46,8 @@ select {
 
 button {
     cursor: pointer;
+    border: none;
+    background: none;
 }
 
 /* Links */

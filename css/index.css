@@ -1,0 +1,61 @@
+/* ================= CONTEÚDO PRINCIPAL (HERO) ================= */
+.hero-container {
+    flex: 1;
+    width: 100%;
+    max-width: 1220px;
+    padding: 40px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-card {
+    background-color: var(--azul-texto);
+    color: #ffffff;
+    border-radius: 42px;
+    padding: 58px 52px;
+    max-width: 630px;
+    box-shadow: 0px 14px 28px rgba(0, 0, 0, 0.16);
+}
+
+.hero-subtitle {
+    display: block;
+    color: var(--amarelo-mel);
+    font-family: 'MinhaFonte', serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 34px;
+}
+
+.hero-card h1 {
+    font-size: 2.55rem;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 38px;
+}
+
+.hero-card p {
+    font-size: 1.08rem;
+    line-height: 1.65;
+    color: #f1f3f5;
+}
+
+.hero-illustration {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-illustration img {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.hero-illustration img:hover {
+    transform: translateY(-6px) scale(1.02);
+}

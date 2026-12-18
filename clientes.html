@@ -10,71 +10,29 @@
     <link rel="icon" type="image/png" href="imagens/favamarela.png" />
 
     <!-- CSS da página -->
+     <link rel="stylesheet" href="css/reset.css">
+     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/clientes.css" />
 </head>
 
 <body>
     <div class="page-wrapper">
 
-        <!-- Decorativo de favos de mel (colmeia regular encaixada) -->
-        <svg class="bg-favos" viewBox="0 0 620 560" fill="none" aria-hidden="true">
-            <g stroke="#F8CE28" stroke-width="15" stroke-linejoin="round">
-                <!-- Coluna 1 (mais à esquerda, invadindo atrás dos cards) -->
-                <polygon points="150,180 230,180 270,249.3 230,318.6 150,318.6 110,249.3" />
-                <polygon points="150,318.6 230,318.6 270,387.8 230,457.1 150,457.1 110,387.8" />
-
-                <!-- Coluna 2 (encaixada no meio) -->
-                <polygon points="270,110.7 350,110.7 390,180 350,249.3 270,249.3 230,180" />
-                <polygon points="270,249.3 350,249.3 390,318.6 350,387.8 270,387.8 230,318.6" />
-                <polygon points="270,387.8 350,387.8 390,457.1 350,526.4 270,526.4 230,457.1" />
-
-                <!-- Coluna 3 -->
-                <polygon points="390,41.4 470,41.4 510,110.7 470,180 390,180 350,110.7" />
-                <polygon points="390,180 470,180 510,249.3 470,318.6 390,318.6 350,249.3" />
-                <polygon points="390,318.6 470,318.6 510,387.8 470,457.1 390,457.1 350,387.8" />
-
-                <!-- Coluna 4 (encostada na borda direita) -->
-                <polygon points="510,-27.8 590,-27.8 630,41.4 590,110.7 510,110.7 470,41.4" />
-                <polygon points="510,110.7 590,110.7 630,180 590,249.3 510,249.3 470,180" />
-                <polygon points="510,249.3 590,249.3 630,318.6 590,387.8 510,387.8 470,318.6" />
-            </g>
-        </svg>
-
-        <!-- Cabeçalho -->
+        <!-- Cabeçalho  -->
         <header class="navbar-container">
             <nav class="navbar" aria-label="Navegação Principal">
-                <svg class="navbar-bg" viewBox="0 0 1160 88" preserveAspectRatio="none" aria-hidden="true">
-                    <path fill="#f8ce28" d="
-                        M 44,0
-                        L 160,0
-                        C 205,0 215,24 250,24
-                        C 285,24 295,0 340,0
-                        L 1116,0
-                        A 44,44 0 0 1 1116,88
-                        L 340,88
-                        C 295,88 285,64 250,64
-                        C 215,64 205,88 160,88
-                        L 44,88
-                        A 44,44 0 0 1 44,0
-                        Z" />
-                </svg>
-
-                <!-- Botão Entrar à esquerda -->
                 <a href="login.html" class="nav-login">
-                    <img src="imagens/colmeia_login.svg" alt="Ícone colmeia entrar" />
+                    <img src="imagens/colmeia_login.svg" alt="Ícone colmeia login" />
                     <span>Entrar</span>
                 </a>
-
-                <!-- Links centrais + Logo à direita -->
                 <div class="nav-main">
                     <ul class="nav-links">
                         <li><a href="profissionais.html">Profissionais</a></li>
                         <li><a href="servicos.html">Serviços</a></li>
-                        <li><a href="clientes.html" class="ativo" aria-current="page">Clientes</a></li>
+                        <li><a href="clientes.html">Clientes</a></li>
                         <li><a href="sobre.html">Informações</a></li>
                     </ul>
-
-                    <a href="index.html" class="logo" aria-label="Página inicial Zumbidu">
+                    <a href="index.html" class="logo">
                         <img src="imagens/horizontal.svg" alt="Zumbidu" />
                     </a>
                 </div>
@@ -267,13 +225,13 @@
 
         </main>
 
-        <!-- Rodapé -->
+        <!-- Rodapé  -->
         <footer class="site-footer">
             <div class="footer-content">
-                <p>&copy; 2026 <strong>ZUMBIDU</strong> by Operários. Todos os direitos reservados.</p>
+                <p>&copy; 2026 <strong>ZUMBIDU</strong> By Operários. Todos os direitos reservados.</p>
                 <div class="footer-links">
                     <a href="#termos">Termos de Uso</a>
-                    <a href="contato.html">Entre em contato</a>
+                    <a href="#privacidade">Entre em contato</a>
                 </div>
             </div>
         </footer>

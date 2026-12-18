@@ -10,171 +10,121 @@
     <link rel="icon" type="image/png" href="imagens/favamarela.png" />
 
     <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/contato.css">
 </head>
 
 <body>
 
-
-    <!-- Cabeçalho -->
-    <header class="navbar-container">
-
-        <nav class="navbar" aria-label="Navegação Principal">
-
-            <svg class="navbar-bg" viewBox="0 0 1160 88" preserveAspectRatio="none" aria-hidden="true">
-
-                <path fill="#fbf0c9" d="
-                M 44,0
-                L 820,0
-                C 865,0 875,24 910,24
-                C 945,24 955,0 1000,0
-                L 1116,0
-                A 44,44 0 0 1 1116,88
-                L 1000,88
-                C 955,88 945,64 910,64
-                C 875,64 865,88 820,88
-                L 44,88
-                A 44,44 0 0 1 44,0
-                Z" />
-
-            </svg>
-
-            <div class="nav-main">
-
-                <a href="index.html" class="logo">
-                    <img src="imagens/horizontal.svg" alt="ZUMBIDU">
+    <div class="page-wrapper">
+        <!-- Cabeçalho  -->
+        <header class="navbar-container">
+            <nav class="navbar" aria-label="Navegação Principal">
+                <a href="login.html" class="nav-login">
+                    <img src="imagens/colmeia_login.svg" alt="Ícone colmeia login" />
+                    <span>Entrar</span>
                 </a>
+                <div class="nav-main">
+                    <ul class="nav-links">
+                        <li><a href="profissionais.html">Profissionais</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="clientes.html">Clientes</a></li>
+                        <li><a href="sobre.html">Informações</a></li>
+                    </ul>
+                    <a href="index.html" class="logo">
+                        <img src="imagens/horizontal.svg" alt="Zumbidu" />
+                    </a>
+                </div>
+            </nav>
+        </header>
 
-                <ul class="nav-links">
 
-                    <li>
-                        <a href="index.html">Início</a>
-                    </li>
+        <main class="conteudo-contato">
 
-                    <li class="has-dropdown">
+            <section class="painel-apresentacao">
 
-                        <a href="categorias.html">Categorias</a>
+                <p class="subtitulo">Fale com a nossa colmeia</p>
 
-                        <ul class="dropdown-menu">
-                            <li><a href="profissionais.html">Profissionais</a></li>
-                            <li><a href="servicos.html">Serviços</a></li>
-                            <li><a href="clientes.html">Clientes</a></li>
-                        </ul>
+                <h1>Entre em contato com o ZUMBIDU!</h1>
 
-                    </li>
+                <p>
+                    Precisa de uma mãozinha? Nossa equipe está aqui
+                    para ajudar você.
+                </p>
 
-                    <li>
-                        <a href="contato.html" aria-current="page">Contato</a>
-                    </li>
+                <p>
+                    Conte com a nossa colmeia para esclarecer dúvidas,
+                    resolver problemas e compartilhar sugestões.
+                </p>
 
-                    <li>
-                        <a href="sobre.html">Sobre</a>
-                    </li>
+            </section>
 
-                </ul>
+            <section class="painel-atendimento" aria-label="Opções de atendimento">
 
+                <article class="opcao-atendimento">
+                    <img src="imagens/ajuda.svg" alt="" class="icone">
+
+                    <h2>Central de ajuda</h2>
+
+                    <p>Encontre respostas para as principais dúvidas.</p>
+
+                    <a href="#" class="botao-atendimento">
+                        Consultar dúvidas
+                    </a>
+                </article>
+
+                <article class="opcao-atendimento">
+                    <img src="imagens/suporte.svg" alt="" class="icone">
+
+                    <h2>Suporte ao cliente</h2>
+
+                    <p>Precisa de ajuda? Conte com nossa equipe.</p>
+
+                    <a href="#" class="botao-atendimento">
+                        Solicitar suporte
+                    </a>
+                </article>
+
+                <article class="opcao-atendimento">
+                    <img src="imagens/parceiro.svg" alt="" class="icone">
+                    <h2>Seja um parceiro</h2>
+
+                    <p>Faça parte da nossa colmeia de profissionais.</p>
+
+                    <a href="#" class="botao-atendimento">
+                        Quero participar
+                    </a>
+                </article>
+
+                <article class="opcao-atendimento">
+                    <img src="imagens/sugestoes.svg" alt="" class="icone">
+                    <h2>Sugestões</h2>
+
+                    <p>Ajude a melhorar nossa comunidade.</p>
+
+                    <a href="#" class="botao-atendimento">
+                        Enviar sugestão
+                    </a>
+                </article>
+
+            </section>
+
+
+        </main>
+
+
+
+        <!-- Rodapé  -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p>&copy; 2026 <strong>ZUMBIDU</strong> By Operários. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#termos">Termos de Uso</a>
+                    <a href="#privacidade">Entre em contato</a>
+                </div>
             </div>
-
-            <a href="login.html" class="nav-login">
-                <img src="imagens/colmeia_login.svg" alt="">
-                <span>Login</span>
-            </a>
-
-        </nav>
-
-    </header>
-
-
-    <main class="conteudo-contato">
-
-        <section class="painel-apresentacao">
-
-            <p class="subtitulo">Fale com a nossa colmeia</p>
-
-            <h1>Entre em contato com o ZUMBIDU!</h1>
-
-            <p>
-                Precisa de uma mãozinha? Nossa equipe está aqui
-                para ajudar você.
-            </p>
-
-            <p>
-                Conte com a nossa colmeia para esclarecer dúvidas,
-                resolver problemas e compartilhar sugestões.
-            </p>
-
-        </section>
-
-        <section class="painel-atendimento" aria-label="Opções de atendimento">
-
-            <article class="opcao-atendimento">
-                <img src="imagens/ajuda.svg" alt="" class="icone">
-
-                <h2>Central de ajuda</h2>
-
-                <p>Encontre respostas para as principais dúvidas.</p>
-
-                <a href="#" class="botao-atendimento">
-                    Consultar dúvidas
-                </a>
-            </article>
-
-            <article class="opcao-atendimento">
-                <img src="imagens/suporte.svg" alt="" class="icone">
-
-                <h2>Suporte ao cliente</h2>
-
-                <p>Precisa de ajuda? Conte com nossa equipe.</p>
-
-                <a href="#" class="botao-atendimento">
-                    Solicitar suporte
-                </a>
-            </article>
-
-            <article class="opcao-atendimento">
-                <img src="imagens/parceiro.svg" alt="" class="icone">
-                <h2>Seja um parceiro</h2>
-
-                <p>Faça parte da nossa colmeia de profissionais.</p>
-
-                <a href="#" class="botao-atendimento">
-                    Quero participar
-                </a>
-            </article>
-
-            <article class="opcao-atendimento">
-                <img src="imagens/sugestoes.svg" alt="" class="icone">
-                <h2>Sugestões</h2>
-
-                <p>Ajude a melhorar nossa comunidade.</p>
-
-                <a href="#" class="botao-atendimento">
-                    Enviar sugestão
-                </a>
-            </article>
-
-        </section>
-
-
-    </main>
-
-
-
-    <footer class="site-footer">
-        <div class="footer-content">
-
-            <p>
-                &copy; 2026 <strong>ZUMBIDU</strong> By Operários.
-                Todos os direitos reservados.
-            </p>
-
-            <div class="footer-links">
-                <a href="#termos">Termos de Uso</a>
-                <a href="#privacidade">Política de Privacidade</a>
-            </div>
-
-        </div>
-    </footer>
+        </footer>
+    </div>
 </body>
 
 </html>
